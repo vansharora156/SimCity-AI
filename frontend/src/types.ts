@@ -17,6 +17,8 @@ export interface ZoneProperties {
   center_lat: number;
   data_quality?: string;
   real_buildings_count?: number;
+  metro_stations_count?: number;
+  has_metro?: boolean;
   population?: number;
   mean_commute_min?: number;
   cost_burdened_pct?: number;
@@ -39,11 +41,33 @@ export interface FeatureCollection {
     label: string;
     crs: string;
     model_version: string;
-    rows: number;
-    cols: number;
+    rows?: number;
+    cols?: number;
     zone_count: number;
+    total_osm_buildings?: number;
+    total_osm_road_edges?: number;
+    metro_stations_count?: number;
+    source?: string;
+    ingested_at?: string;
   };
   features: ZoneFeature[];
+}
+
+export interface RealtimeMetrics {
+  status: string;
+  location: string;
+  coordinates: { lat: number; lon: number };
+  timestamp: string;
+  temperature_c: number;
+  humidity_pct: number;
+  wind_speed_kmh: number;
+  pm2_5: number;
+  pm10: number;
+  aqi_us: number;
+  aqi_category: string;
+  traffic_congestion_index: number;
+  metro_status: string;
+  source: string;
 }
 
 export interface PolicyChange {

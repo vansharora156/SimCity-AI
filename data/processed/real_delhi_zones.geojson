@@ -2,19 +2,20 @@
   "type": "FeatureCollection",
   "metadata": {
     "dataset_id": "real-delhi-cp-v1",
-    "label": "Central Delhi (Connaught Place & Barakhamba) \u2014 Real OpenStreetMap Data",
+    "label": "Central Delhi (Connaught Place & Metro Corridor) \u2014 Real OpenStreetMap Data",
     "geography": "New Delhi, NCT, India",
     "crs": "EPSG:4326",
     "center": [
       77.2177,
       28.6304
     ],
-    "zone_count": 25,
-    "total_osm_buildings": 1083,
-    "total_osm_road_nodes": 464,
-    "total_osm_road_edges": 971,
+    "zone_count": 36,
+    "total_osm_buildings": 3907,
+    "total_osm_road_nodes": 1933,
+    "total_osm_road_edges": 4525,
+    "metro_stations_count": 14,
     "source": "OpenStreetMap contributors (ODbL License)",
-    "ingested_at": "2026-11-21T19:06:55.031384+00:00"
+    "ingested_at": "2026-11-21T19:18:08.826801+00:00"
   },
   "features": [
     {
@@ -25,43 +26,45 @@
         "coordinates": [
           [
             [
-              77.21146884,
-              28.6214335
+              77.20405724999999,
+              28.6128615
             ],
             [
-              77.21146884,
-              28.62501026
+              77.20405724999999,
+              28.61877935
             ],
             [
-              77.2074834,
-              28.62501026
+              77.1972321,
+              28.61877935
             ],
             [
-              77.2074834,
-              28.6214335
+              77.1972321,
+              28.6128615
             ],
             [
-              77.21146884,
-              28.6214335
+              77.20405724999999,
+              28.6128615
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_01",
-        "name": "Delhi Sector 01 (R0, C0)",
+        "name": "Paharganj West",
         "row": 0,
         "col": 0,
         "land_use": "residential",
-        "housing_units_total": 376,
-        "housing_units_occupied": 319,
-        "jobs_capacity": 20,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.56,
-        "center_lon": 77.209476,
-        "center_lat": 28.623222,
-        "real_buildings_count": 47,
+        "housing_units_total": 420,
+        "housing_units_occupied": 369,
+        "jobs_capacity": 45,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.51,
+        "center_lon": 77.200645,
+        "center_lat": 28.61582,
+        "real_buildings_count": 37,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -73,43 +76,45 @@
         "coordinates": [
           [
             [
-              77.21545427999999,
-              28.6214335
+              77.21088239999999,
+              28.6128615
             ],
             [
-              77.21545427999999,
-              28.62501026
+              77.21088239999999,
+              28.61877935
             ],
             [
-              77.21146884,
-              28.62501026
+              77.20405724999999,
+              28.61877935
             ],
             [
-              77.21146884,
-              28.6214335
+              77.20405724999999,
+              28.6128615
             ],
             [
-              77.21545427999999,
-              28.6214335
+              77.21088239999999,
+              28.6128615
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_02",
-        "name": "Delhi Sector 02 (R0, C1)",
+        "name": "Nabi Karim Node",
         "row": 0,
         "col": 1,
         "land_use": "residential",
-        "housing_units_total": 136,
-        "housing_units_occupied": 115,
-        "jobs_capacity": 80,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.67,
-        "center_lon": 77.213462,
-        "center_lat": 28.623222,
-        "real_buildings_count": 17,
+        "housing_units_total": 288,
+        "housing_units_occupied": 253,
+        "jobs_capacity": 45,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.61,
+        "center_lon": 77.20747,
+        "center_lat": 28.61582,
+        "real_buildings_count": 26,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -121,43 +126,45 @@
         "coordinates": [
           [
             [
-              77.21943972,
-              28.6214335
+              77.21770755,
+              28.6128615
             ],
             [
-              77.21943972,
-              28.62501026
+              77.21770755,
+              28.61877935
             ],
             [
-              77.21545428,
-              28.62501026
+              77.2108824,
+              28.61877935
             ],
             [
-              77.21545428,
-              28.6214335
+              77.2108824,
+              28.6128615
             ],
             [
-              77.21943972,
-              28.6214335
+              77.21770755,
+              28.6128615
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_03",
-        "name": "Delhi Sector 03 (R0, C2)",
+        "name": "New Delhi Railway Stn",
         "row": 0,
         "col": 2,
         "land_use": "residential",
-        "housing_units_total": 216,
-        "housing_units_occupied": 183,
-        "jobs_capacity": 20,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.71,
-        "center_lon": 77.217447,
-        "center_lat": 28.623222,
-        "real_buildings_count": 27,
+        "housing_units_total": 444,
+        "housing_units_occupied": 390,
+        "jobs_capacity": 30,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.82,
+        "center_lon": 77.214295,
+        "center_lat": 28.61582,
+        "real_buildings_count": 37,
+        "metro_stations_count": 1,
+        "has_metro": true,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -169,43 +176,45 @@
         "coordinates": [
           [
             [
-              77.22342515999999,
-              28.6214335
+              77.2245327,
+              28.6128615
             ],
             [
-              77.22342515999999,
-              28.62501026
+              77.2245327,
+              28.61877935
             ],
             [
-              77.21943972,
-              28.62501026
+              77.21770755,
+              28.61877935
             ],
             [
-              77.21943972,
-              28.6214335
+              77.21770755,
+              28.6128615
             ],
             [
-              77.22342515999999,
-              28.6214335
+              77.2245327,
+              28.6128615
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_04",
-        "name": "Delhi Sector 04 (R0, C3)",
+        "name": "Ajmeri Gate Hub",
         "row": 0,
         "col": 3,
         "land_use": "residential",
-        "housing_units_total": 304,
-        "housing_units_occupied": 258,
-        "jobs_capacity": 20,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.68,
-        "center_lon": 77.221432,
-        "center_lat": 28.623222,
-        "real_buildings_count": 38,
+        "housing_units_total": 544,
+        "housing_units_occupied": 478,
+        "jobs_capacity": 60,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.67,
+        "center_lon": 77.22112,
+        "center_lat": 28.61582,
+        "real_buildings_count": 48,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -217,43 +226,45 @@
         "coordinates": [
           [
             [
-              77.2274106,
-              28.6214335
+              77.23135785,
+              28.6128615
             ],
             [
-              77.2274106,
-              28.62501026
+              77.23135785,
+              28.61877935
             ],
             [
-              77.22342516,
-              28.62501026
+              77.2245327,
+              28.61877935
             ],
             [
-              77.22342516,
-              28.6214335
+              77.2245327,
+              28.6128615
             ],
             [
-              77.2274106,
-              28.6214335
+              77.23135785,
+              28.6128615
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_05",
-        "name": "Delhi Sector 05 (R0, C4)",
+        "name": "Minto Road North",
         "row": 0,
         "col": 4,
         "land_use": "residential",
-        "housing_units_total": 176,
-        "housing_units_occupied": 149,
-        "jobs_capacity": 20,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.58,
-        "center_lon": 77.225418,
-        "center_lat": 28.623222,
-        "real_buildings_count": 22,
+        "housing_units_total": 288,
+        "housing_units_occupied": 253,
+        "jobs_capacity": 30,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.61,
+        "center_lon": 77.227945,
+        "center_lat": 28.61582,
+        "real_buildings_count": 24,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -265,43 +276,45 @@
         "coordinates": [
           [
             [
-              77.21146884,
-              28.62501026
+              77.238183,
+              28.6128615
             ],
             [
-              77.21146884,
-              28.62858702
+              77.238183,
+              28.61877935
             ],
             [
-              77.2074834,
-              28.62858702
+              77.23135785000001,
+              28.61877935
             ],
             [
-              77.2074834,
-              28.62501026
+              77.23135785000001,
+              28.6128615
             ],
             [
-              77.21146884,
-              28.62501026
+              77.238183,
+              28.6128615
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_06",
-        "name": "Delhi Sector 06 (R1, C0)",
-        "row": 1,
-        "col": 0,
+        "name": "DDU Marg",
+        "row": 0,
+        "col": 5,
         "land_use": "residential",
-        "housing_units_total": 296,
-        "housing_units_occupied": 251,
-        "jobs_capacity": 100,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.64,
-        "center_lon": 77.209476,
-        "center_lat": 28.626799,
-        "real_buildings_count": 37,
+        "housing_units_total": 548,
+        "housing_units_occupied": 482,
+        "jobs_capacity": 30,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.51,
+        "center_lon": 77.23477,
+        "center_lat": 28.61582,
+        "real_buildings_count": 47,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -313,43 +326,45 @@
         "coordinates": [
           [
             [
-              77.21545427999999,
-              28.62501026
+              77.20405724999999,
+              28.61877935
             ],
             [
-              77.21545427999999,
-              28.62858702
+              77.20405724999999,
+              28.6246972
             ],
             [
-              77.21146884,
-              28.62858702
+              77.1972321,
+              28.6246972
             ],
             [
-              77.21146884,
-              28.62501026
+              77.1972321,
+              28.61877935
             ],
             [
-              77.21545427999999,
-              28.62501026
+              77.20405724999999,
+              28.61877935
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_07",
-        "name": "Delhi Sector 07 (R1, C1)",
+        "name": "Gole Market North",
         "row": 1,
-        "col": 1,
+        "col": 0,
         "land_use": "residential",
-        "housing_units_total": 248,
-        "housing_units_occupied": 210,
-        "jobs_capacity": 200,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.78,
-        "center_lon": 77.213462,
-        "center_lat": 28.626799,
-        "real_buildings_count": 31,
+        "housing_units_total": 1884,
+        "housing_units_occupied": 1657,
+        "jobs_capacity": 45,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.58,
+        "center_lon": 77.200645,
+        "center_lat": 28.621738,
+        "real_buildings_count": 159,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -361,43 +376,45 @@
         "coordinates": [
           [
             [
-              77.21943972,
-              28.62501026
+              77.21088239999999,
+              28.61877935
             ],
             [
-              77.21943972,
-              28.62858702
+              77.21088239999999,
+              28.6246972
             ],
             [
-              77.21545428,
-              28.62858702
+              77.20405724999999,
+              28.6246972
             ],
             [
-              77.21545428,
-              28.62501026
+              77.20405724999999,
+              28.61877935
             ],
             [
-              77.21943972,
-              28.62501026
+              77.21088239999999,
+              28.61877935
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_08",
-        "name": "Delhi Sector 08 (R1, C2)",
+        "name": "Baird Lane",
         "row": 1,
-        "col": 2,
+        "col": 1,
         "land_use": "residential",
-        "housing_units_total": 176,
-        "housing_units_occupied": 149,
-        "jobs_capacity": 20,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.86,
-        "center_lon": 77.217447,
-        "center_lat": 28.626799,
-        "real_buildings_count": 22,
+        "housing_units_total": 1056,
+        "housing_units_occupied": 929,
+        "jobs_capacity": 45,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.71,
+        "center_lon": 77.20747,
+        "center_lat": 28.621738,
+        "real_buildings_count": 90,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -409,43 +426,45 @@
         "coordinates": [
           [
             [
-              77.22342515999999,
-              28.62501026
+              77.21770755,
+              28.61877935
             ],
             [
-              77.22342515999999,
-              28.62858702
+              77.21770755,
+              28.6246972
             ],
             [
-              77.21943972,
-              28.62858702
+              77.2108824,
+              28.6246972
             ],
             [
-              77.21943972,
-              28.62501026
+              77.2108824,
+              28.61877935
             ],
             [
-              77.22342515999999,
-              28.62501026
+              77.21770755,
+              28.61877935
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_09",
-        "name": "Delhi Sector 09 (R1, C3)",
+        "name": "CP Outer Circle North",
         "row": 1,
-        "col": 3,
+        "col": 2,
         "land_use": "residential",
-        "housing_units_total": 352,
-        "housing_units_occupied": 299,
-        "jobs_capacity": 120,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.79,
-        "center_lon": 77.221432,
-        "center_lat": 28.626799,
-        "real_buildings_count": 44,
+        "housing_units_total": 764,
+        "housing_units_occupied": 672,
+        "jobs_capacity": 75,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.95,
+        "center_lon": 77.214295,
+        "center_lat": 28.621738,
+        "real_buildings_count": 67,
+        "metro_stations_count": 2,
+        "has_metro": true,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -457,43 +476,45 @@
         "coordinates": [
           [
             [
-              77.2274106,
-              28.62501026
+              77.2245327,
+              28.61877935
             ],
             [
-              77.2274106,
-              28.62858702
+              77.2245327,
+              28.6246972
             ],
             [
-              77.22342516,
-              28.62858702
+              77.21770755,
+              28.6246972
             ],
             [
-              77.22342516,
-              28.62501026
+              77.21770755,
+              28.61877935
             ],
             [
-              77.2274106,
-              28.62501026
+              77.2245327,
+              28.61877935
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_10",
-        "name": "Delhi Sector 10 (R1, C4)",
+        "name": "Minto Bridge East",
         "row": 1,
-        "col": 4,
+        "col": 3,
         "land_use": "residential",
-        "housing_units_total": 392,
-        "housing_units_occupied": 333,
-        "jobs_capacity": 60,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.66,
-        "center_lon": 77.225418,
-        "center_lat": 28.626799,
-        "real_buildings_count": 49,
+        "housing_units_total": 880,
+        "housing_units_occupied": 774,
+        "jobs_capacity": 30,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.95,
+        "center_lon": 77.22112,
+        "center_lat": 28.621738,
+        "real_buildings_count": 74,
+        "metro_stations_count": 1,
+        "has_metro": true,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -505,43 +526,45 @@
         "coordinates": [
           [
             [
-              77.21146884,
-              28.628587019999998
+              77.23135785,
+              28.61877935
             ],
             [
-              77.21146884,
-              28.63216378
+              77.23135785,
+              28.6246972
             ],
             [
-              77.2074834,
-              28.63216378
+              77.2245327,
+              28.6246972
             ],
             [
-              77.2074834,
-              28.628587019999998
+              77.2245327,
+              28.61877935
             ],
             [
-              77.21146884,
-              28.628587019999998
+              77.23135785,
+              28.61877935
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_11",
-        "name": "Delhi Sector 11 (R2, C0)",
-        "row": 2,
-        "col": 0,
+        "name": "Barakhamba North",
+        "row": 1,
+        "col": 4,
         "land_use": "residential",
-        "housing_units_total": 560,
-        "housing_units_occupied": 476,
-        "jobs_capacity": 20,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.67,
-        "center_lon": 77.209476,
-        "center_lat": 28.630375,
-        "real_buildings_count": 70,
+        "housing_units_total": 680,
+        "housing_units_occupied": 598,
+        "jobs_capacity": 75,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.7,
+        "center_lon": 77.227945,
+        "center_lat": 28.621738,
+        "real_buildings_count": 60,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -553,43 +576,45 @@
         "coordinates": [
           [
             [
-              77.21545427999999,
-              28.628587019999998
+              77.238183,
+              28.61877935
             ],
             [
-              77.21545427999999,
-              28.63216378
+              77.238183,
+              28.6246972
             ],
             [
-              77.21146884,
-              28.63216378
+              77.23135785000001,
+              28.6246972
             ],
             [
-              77.21146884,
-              28.628587019999998
+              77.23135785000001,
+              28.61877935
             ],
             [
-              77.21545427999999,
-              28.628587019999998
+              77.238183,
+              28.61877935
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_12",
-        "name": "Delhi Sector 12 (R2, C1)",
-        "row": 2,
-        "col": 1,
+        "name": "Bhavbhuti Marg",
+        "row": 1,
+        "col": 5,
         "land_use": "residential",
-        "housing_units_total": 424,
-        "housing_units_occupied": 360,
-        "jobs_capacity": 80,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.83,
-        "center_lon": 77.213462,
-        "center_lat": 28.630375,
-        "real_buildings_count": 53,
+        "housing_units_total": 844,
+        "housing_units_occupied": 742,
+        "jobs_capacity": 60,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.58,
+        "center_lon": 77.23477,
+        "center_lat": 28.621738,
+        "real_buildings_count": 73,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -601,43 +626,45 @@
         "coordinates": [
           [
             [
-              77.21943972,
-              28.628587019999998
+              77.20405724999999,
+              28.6246972
             ],
             [
-              77.21943972,
-              28.63216378
+              77.20405724999999,
+              28.63061505
             ],
             [
-              77.21545428,
-              28.63216378
+              77.1972321,
+              28.63061505
             ],
             [
-              77.21545428,
-              28.628587019999998
+              77.1972321,
+              28.6246972
             ],
             [
-              77.21943972,
-              28.628587019999998
+              77.20405724999999,
+              28.6246972
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_13",
-        "name": "Delhi Sector 13 (R2, C2)",
+        "name": "Gole Market Core",
         "row": 2,
-        "col": 2,
+        "col": 0,
         "land_use": "residential",
-        "housing_units_total": 280,
-        "housing_units_occupied": 238,
-        "jobs_capacity": 320,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.99,
-        "center_lon": 77.217447,
-        "center_lat": 28.630375,
-        "real_buildings_count": 35,
+        "housing_units_total": 1560,
+        "housing_units_occupied": 1372,
+        "jobs_capacity": 90,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.62,
+        "center_lon": 77.200645,
+        "center_lat": 28.627656,
+        "real_buildings_count": 134,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -649,43 +676,45 @@
         "coordinates": [
           [
             [
-              77.22342515999999,
-              28.628587019999998
+              77.21088239999999,
+              28.6246972
             ],
             [
-              77.22342515999999,
-              28.63216378
+              77.21088239999999,
+              28.63061505
             ],
             [
-              77.21943972,
-              28.63216378
+              77.20405724999999,
+              28.63061505
             ],
             [
-              77.21943972,
-              28.628587019999998
+              77.20405724999999,
+              28.6246972
             ],
             [
-              77.22342515999999,
-              28.628587019999998
+              77.21088239999999,
+              28.6246972
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_14",
-        "name": "Delhi Sector 14 (R2, C3)",
+        "name": "Shivaji Stadium Hub",
         "row": 2,
-        "col": 3,
-        "land_use": "commercial",
-        "housing_units_total": 44,
-        "housing_units_occupied": 37,
-        "jobs_capacity": 1085,
-        "baseline_monthly_rent": 28000,
-        "current_rent": 28000,
-        "access_score": 0.85,
-        "center_lon": 77.221432,
-        "center_lat": 28.630375,
-        "real_buildings_count": 31,
+        "col": 1,
+        "land_use": "residential",
+        "housing_units_total": 1500,
+        "housing_units_occupied": 1320,
+        "jobs_capacity": 180,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.77,
+        "center_lon": 77.20747,
+        "center_lat": 28.627656,
+        "real_buildings_count": 133,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -697,43 +726,45 @@
         "coordinates": [
           [
             [
-              77.2274106,
-              28.628587019999998
+              77.21770755,
+              28.6246972
             ],
             [
-              77.2274106,
-              28.63216378
+              77.21770755,
+              28.63061505
             ],
             [
-              77.22342516,
-              28.63216378
+              77.2108824,
+              28.63061505
             ],
             [
-              77.22342516,
-              28.628587019999998
+              77.2108824,
+              28.6246972
             ],
             [
-              77.2274106,
-              28.628587019999998
+              77.21770755,
+              28.6246972
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_15",
-        "name": "Delhi Sector 15 (R2, C4)",
+        "name": "Rajiv Chowk Core (CP)",
         "row": 2,
-        "col": 4,
+        "col": 2,
         "land_use": "residential",
-        "housing_units_total": 208,
-        "housing_units_occupied": 176,
-        "jobs_capacity": 100,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.69,
-        "center_lon": 77.225418,
-        "center_lat": 28.630375,
-        "real_buildings_count": 26,
+        "housing_units_total": 1168,
+        "housing_units_occupied": 1027,
+        "jobs_capacity": 285,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 1.0,
+        "center_lon": 77.214295,
+        "center_lat": 28.627656,
+        "real_buildings_count": 110,
+        "metro_stations_count": 1,
+        "has_metro": true,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -745,43 +776,45 @@
         "coordinates": [
           [
             [
-              77.21146884,
-              28.63216378
+              77.2245327,
+              28.6246972
             ],
             [
-              77.21146884,
-              28.63574054
+              77.2245327,
+              28.63061505
             ],
             [
-              77.2074834,
-              28.63574054
+              77.21770755,
+              28.63061505
             ],
             [
-              77.2074834,
-              28.63216378
+              77.21770755,
+              28.6246972
             ],
             [
-              77.21146884,
-              28.63216378
+              77.2245327,
+              28.6246972
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_16",
-        "name": "Delhi Sector 16 (R3, C0)",
-        "row": 3,
-        "col": 0,
+        "name": "Statesman House Node",
+        "row": 2,
+        "col": 3,
         "land_use": "residential",
-        "housing_units_total": 704,
-        "housing_units_occupied": 598,
-        "jobs_capacity": 40,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.64,
-        "center_lon": 77.209476,
-        "center_lat": 28.633952,
-        "real_buildings_count": 88,
+        "housing_units_total": 980,
+        "housing_units_occupied": 862,
+        "jobs_capacity": 255,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.9,
+        "center_lon": 77.22112,
+        "center_lat": 28.627656,
+        "real_buildings_count": 93,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -793,43 +826,45 @@
         "coordinates": [
           [
             [
-              77.21545427999999,
-              28.63216378
+              77.23135785,
+              28.6246972
             ],
             [
-              77.21545427999999,
-              28.63574054
+              77.23135785,
+              28.63061505
             ],
             [
-              77.21146884,
-              28.63574054
+              77.2245327,
+              28.63061505
             ],
             [
-              77.21146884,
-              28.63216378
+              77.2245327,
+              28.6246972
             ],
             [
-              77.21545427999999,
-              28.63216378
+              77.23135785,
+              28.6246972
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_17",
-        "name": "Delhi Sector 17 (R3, C1)",
-        "row": 3,
-        "col": 1,
+        "name": "Barakhamba Towers",
+        "row": 2,
+        "col": 4,
         "land_use": "residential",
-        "housing_units_total": 280,
-        "housing_units_occupied": 238,
-        "jobs_capacity": 40,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.78,
-        "center_lon": 77.213462,
-        "center_lat": 28.633952,
-        "real_buildings_count": 35,
+        "housing_units_total": 1336,
+        "housing_units_occupied": 1175,
+        "jobs_capacity": 150,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.92,
+        "center_lon": 77.227945,
+        "center_lat": 28.627656,
+        "real_buildings_count": 118,
+        "metro_stations_count": 1,
+        "has_metro": true,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -841,43 +876,45 @@
         "coordinates": [
           [
             [
-              77.21943972,
-              28.63216378
+              77.238183,
+              28.6246972
             ],
             [
-              77.21943972,
-              28.63574054
+              77.238183,
+              28.63061505
             ],
             [
-              77.21545428,
-              28.63574054
+              77.23135785000001,
+              28.63061505
             ],
             [
-              77.21545428,
-              28.63216378
+              77.23135785000001,
+              28.6246972
             ],
             [
-              77.21943972,
-              28.63216378
+              77.238183,
+              28.6246972
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_18",
-        "name": "Delhi Sector 18 (R3, C2)",
-        "row": 3,
-        "col": 2,
+        "name": "Mandi House North",
+        "row": 2,
+        "col": 5,
         "land_use": "residential",
-        "housing_units_total": 288,
-        "housing_units_occupied": 244,
-        "jobs_capacity": 320,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.86,
-        "center_lon": 77.217447,
-        "center_lat": 28.633952,
-        "real_buildings_count": 36,
+        "housing_units_total": 1776,
+        "housing_units_occupied": 1562,
+        "jobs_capacity": 450,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.77,
+        "center_lon": 77.23477,
+        "center_lat": 28.627656,
+        "real_buildings_count": 168,
+        "metro_stations_count": 2,
+        "has_metro": true,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -889,43 +926,45 @@
         "coordinates": [
           [
             [
-              77.22342515999999,
-              28.63216378
+              77.20405724999999,
+              28.630615050000003
             ],
             [
-              77.22342515999999,
-              28.63574054
+              77.20405724999999,
+              28.636532900000002
             ],
             [
-              77.21943972,
-              28.63574054
+              77.1972321,
+              28.636532900000002
             ],
             [
-              77.21943972,
-              28.63216378
+              77.1972321,
+              28.630615050000003
             ],
             [
-              77.22342515999999,
-              28.63216378
+              77.20405724999999,
+              28.630615050000003
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_19",
-        "name": "Delhi Sector 19 (R3, C3)",
+        "name": "Patel Chowk Metro",
         "row": 3,
-        "col": 3,
-        "land_use": "mixed_use",
-        "housing_units_total": 185,
-        "housing_units_occupied": 157,
-        "jobs_capacity": 925,
-        "baseline_monthly_rent": 25000,
-        "current_rent": 25000,
-        "access_score": 0.79,
-        "center_lon": 77.221432,
-        "center_lat": 28.633952,
-        "real_buildings_count": 37,
+        "col": 0,
+        "land_use": "residential",
+        "housing_units_total": 1492,
+        "housing_units_occupied": 1312,
+        "jobs_capacity": 60,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.62,
+        "center_lon": 77.200645,
+        "center_lat": 28.633574,
+        "real_buildings_count": 127,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -937,43 +976,45 @@
         "coordinates": [
           [
             [
-              77.2274106,
-              28.63216378
+              77.21088239999999,
+              28.630615050000003
             ],
             [
-              77.2274106,
-              28.63574054
+              77.21088239999999,
+              28.636532900000002
             ],
             [
-              77.22342516,
-              28.63574054
+              77.20405724999999,
+              28.636532900000002
             ],
             [
-              77.22342516,
-              28.63216378
+              77.20405724999999,
+              28.630615050000003
             ],
             [
-              77.2274106,
-              28.63216378
+              77.21088239999999,
+              28.630615050000003
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_20",
-        "name": "Delhi Sector 20 (R3, C4)",
+        "name": "Parliament St West",
         "row": 3,
-        "col": 4,
+        "col": 1,
         "land_use": "residential",
-        "housing_units_total": 344,
-        "housing_units_occupied": 292,
-        "jobs_capacity": 200,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.66,
-        "center_lon": 77.225418,
-        "center_lat": 28.633952,
-        "real_buildings_count": 43,
+        "housing_units_total": 3168,
+        "housing_units_occupied": 2787,
+        "jobs_capacity": 135,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.76,
+        "center_lon": 77.20747,
+        "center_lat": 28.633574,
+        "real_buildings_count": 270,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -985,43 +1026,45 @@
         "coordinates": [
           [
             [
-              77.21146884,
-              28.635740539999997
+              77.21770755,
+              28.630615050000003
             ],
             [
-              77.21146884,
-              28.6393173
+              77.21770755,
+              28.636532900000002
             ],
             [
-              77.2074834,
-              28.6393173
+              77.2108824,
+              28.636532900000002
             ],
             [
-              77.2074834,
-              28.635740539999997
+              77.2108824,
+              28.630615050000003
             ],
             [
-              77.21146884,
-              28.635740539999997
+              77.21770755,
+              28.630615050000003
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_21",
-        "name": "Delhi Sector 21 (R4, C0)",
-        "row": 4,
-        "col": 0,
+        "name": "Janpath Central Hub",
+        "row": 3,
+        "col": 2,
         "land_use": "residential",
-        "housing_units_total": 528,
-        "housing_units_occupied": 448,
-        "jobs_capacity": 220,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.56,
-        "center_lon": 77.209476,
-        "center_lat": 28.637529,
-        "real_buildings_count": 66,
+        "housing_units_total": 1220,
+        "housing_units_occupied": 1073,
+        "jobs_capacity": 255,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.9,
+        "center_lon": 77.214295,
+        "center_lat": 28.633574,
+        "real_buildings_count": 113,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -1033,43 +1076,45 @@
         "coordinates": [
           [
             [
-              77.21545427999999,
-              28.635740539999997
+              77.2245327,
+              28.630615050000003
             ],
             [
-              77.21545427999999,
-              28.6393173
+              77.2245327,
+              28.636532900000002
             ],
             [
-              77.21146884,
-              28.6393173
+              77.21770755,
+              28.636532900000002
             ],
             [
-              77.21146884,
-              28.635740539999997
+              77.21770755,
+              28.630615050000003
             ],
             [
-              77.21545427999999,
-              28.635740539999997
+              77.2245327,
+              28.630615050000003
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_22",
-        "name": "Delhi Sector 22 (R4, C1)",
-        "row": 4,
-        "col": 1,
-        "land_use": "residential",
-        "housing_units_total": 480,
-        "housing_units_occupied": 408,
-        "jobs_capacity": 20,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.67,
-        "center_lon": 77.213462,
-        "center_lat": 28.637529,
-        "real_buildings_count": 60,
+        "name": "Tolstoy Marg Commercial",
+        "row": 3,
+        "col": 3,
+        "land_use": "mixed_use",
+        "housing_units_total": 594,
+        "housing_units_occupied": 522,
+        "jobs_capacity": 2475,
+        "baseline_monthly_rent": 26000,
+        "current_rent": 26000,
+        "access_score": 1.0,
+        "center_lon": 77.22112,
+        "center_lat": 28.633574,
+        "real_buildings_count": 99,
+        "metro_stations_count": 2,
+        "has_metro": true,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -1081,43 +1126,45 @@
         "coordinates": [
           [
             [
-              77.21943972,
-              28.635740539999997
+              77.23135785,
+              28.630615050000003
             ],
             [
-              77.21943972,
-              28.6393173
+              77.23135785,
+              28.636532900000002
             ],
             [
-              77.21545428,
-              28.6393173
+              77.2245327,
+              28.636532900000002
             ],
             [
-              77.21545428,
-              28.635740539999997
+              77.2245327,
+              28.630615050000003
             ],
             [
-              77.21943972,
-              28.635740539999997
+              77.23135785,
+              28.630615050000003
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_23",
-        "name": "Delhi Sector 23 (R4, C2)",
-        "row": 4,
-        "col": 2,
+        "name": "KG Marg Corporate",
+        "row": 3,
+        "col": 4,
         "land_use": "residential",
-        "housing_units_total": 256,
-        "housing_units_occupied": 217,
-        "jobs_capacity": 20,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.71,
-        "center_lon": 77.217447,
-        "center_lat": 28.637529,
-        "real_buildings_count": 32,
+        "housing_units_total": 984,
+        "housing_units_occupied": 865,
+        "jobs_capacity": 45,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.76,
+        "center_lon": 77.227945,
+        "center_lat": 28.633574,
+        "real_buildings_count": 84,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -1129,43 +1176,45 @@
         "coordinates": [
           [
             [
-              77.22342515999999,
-              28.635740539999997
+              77.238183,
+              28.630615050000003
             ],
             [
-              77.22342515999999,
-              28.6393173
+              77.238183,
+              28.636532900000002
             ],
             [
-              77.21943972,
-              28.6393173
+              77.23135785000001,
+              28.636532900000002
             ],
             [
-              77.21943972,
-              28.635740539999997
+              77.23135785000001,
+              28.630615050000003
             ],
             [
-              77.22342515999999,
-              28.635740539999997
+              77.238183,
+              28.630615050000003
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_24",
-        "name": "Delhi Sector 24 (R4, C3)",
-        "row": 4,
-        "col": 3,
+        "name": "Mandi House Cultural",
+        "row": 3,
+        "col": 5,
         "land_use": "residential",
-        "housing_units_total": 176,
-        "housing_units_occupied": 149,
-        "jobs_capacity": 20,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.68,
-        "center_lon": 77.221432,
-        "center_lat": 28.637529,
-        "real_buildings_count": 22,
+        "housing_units_total": 912,
+        "housing_units_occupied": 802,
+        "jobs_capacity": 90,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.62,
+        "center_lon": 77.23477,
+        "center_lat": 28.633574,
+        "real_buildings_count": 80,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     },
@@ -1177,43 +1226,595 @@
         "coordinates": [
           [
             [
-              77.2274106,
-              28.635740539999997
+              77.20405724999999,
+              28.636532900000002
             ],
             [
-              77.2274106,
-              28.6393173
+              77.20405724999999,
+              28.642450750000002
             ],
             [
-              77.22342516,
-              28.6393173
+              77.1972321,
+              28.642450750000002
             ],
             [
-              77.22342516,
-              28.635740539999997
+              77.1972321,
+              28.636532900000002
             ],
             [
-              77.2274106,
-              28.635740539999997
+              77.20405724999999,
+              28.636532900000002
             ]
           ]
         ]
       },
       "properties": {
         "zone_id": "DELHI_25",
-        "name": "Delhi Sector 25 (R4, C4)",
+        "name": "Ashoka Road Diplomatic",
+        "row": 4,
+        "col": 0,
+        "land_use": "residential",
+        "housing_units_total": 952,
+        "housing_units_occupied": 837,
+        "jobs_capacity": 285,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.57,
+        "center_lon": 77.200645,
+        "center_lat": 28.639492,
+        "real_buildings_count": 92,
+        "metro_stations_count": 0,
+        "has_metro": false,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_26",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21088239999999,
+              28.636532900000002
+            ],
+            [
+              77.21088239999999,
+              28.642450750000002
+            ],
+            [
+              77.20405724999999,
+              28.642450750000002
+            ],
+            [
+              77.20405724999999,
+              28.636532900000002
+            ],
+            [
+              77.21088239999999,
+              28.636532900000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_26",
+        "name": "Windsor Place Hub",
+        "row": 4,
+        "col": 1,
+        "land_use": "residential",
+        "housing_units_total": 4068,
+        "housing_units_occupied": 3579,
+        "jobs_capacity": 180,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.85,
+        "center_lon": 77.20747,
+        "center_lat": 28.639492,
+        "real_buildings_count": 347,
+        "metro_stations_count": 1,
+        "has_metro": true,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_27",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21770755,
+              28.636532900000002
+            ],
+            [
+              77.21770755,
+              28.642450750000002
+            ],
+            [
+              77.2108824,
+              28.642450750000002
+            ],
+            [
+              77.2108824,
+              28.636532900000002
+            ],
+            [
+              77.21770755,
+              28.636532900000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_27",
+        "name": "Janpath South",
+        "row": 4,
+        "col": 2,
+        "land_use": "residential",
+        "housing_units_total": 2700,
+        "housing_units_occupied": 2376,
+        "jobs_capacity": 90,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.79,
+        "center_lon": 77.214295,
+        "center_lat": 28.639492,
+        "real_buildings_count": 229,
+        "metro_stations_count": 0,
+        "has_metro": false,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_28",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.2245327,
+              28.636532900000002
+            ],
+            [
+              77.2245327,
+              28.642450750000002
+            ],
+            [
+              77.21770755,
+              28.642450750000002
+            ],
+            [
+              77.21770755,
+              28.636532900000002
+            ],
+            [
+              77.2245327,
+              28.636532900000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_28",
+        "name": "Ferozshah Road",
+        "row": 4,
+        "col": 3,
+        "land_use": "residential",
+        "housing_units_total": 568,
+        "housing_units_occupied": 499,
+        "jobs_capacity": 195,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.79,
+        "center_lon": 77.22112,
+        "center_lat": 28.639492,
+        "real_buildings_count": 56,
+        "metro_stations_count": 0,
+        "has_metro": false,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_29",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.23135785,
+              28.636532900000002
+            ],
+            [
+              77.23135785,
+              28.642450750000002
+            ],
+            [
+              77.2245327,
+              28.642450750000002
+            ],
+            [
+              77.2245327,
+              28.636532900000002
+            ],
+            [
+              77.23135785,
+              28.636532900000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_29",
+        "name": "Canning Lane Sector",
         "row": 4,
         "col": 4,
         "land_use": "residential",
-        "housing_units_total": 328,
-        "housing_units_occupied": 278,
-        "jobs_capacity": 20,
-        "baseline_monthly_rent": 22000,
-        "current_rent": 22000,
-        "access_score": 0.58,
-        "center_lon": 77.225418,
-        "center_lat": 28.637529,
-        "real_buildings_count": 41,
+        "housing_units_total": 912,
+        "housing_units_occupied": 802,
+        "jobs_capacity": 45,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.7,
+        "center_lon": 77.227945,
+        "center_lat": 28.639492,
+        "real_buildings_count": 78,
+        "metro_stations_count": 0,
+        "has_metro": false,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_30",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.238183,
+              28.636532900000002
+            ],
+            [
+              77.238183,
+              28.642450750000002
+            ],
+            [
+              77.23135785000001,
+              28.642450750000002
+            ],
+            [
+              77.23135785000001,
+              28.636532900000002
+            ],
+            [
+              77.238183,
+              28.636532900000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_30",
+        "name": "Tilak Marg Courts",
+        "row": 4,
+        "col": 5,
+        "land_use": "residential",
+        "housing_units_total": 484,
+        "housing_units_occupied": 425,
+        "jobs_capacity": 105,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.57,
+        "center_lon": 77.23477,
+        "center_lat": 28.639492,
+        "real_buildings_count": 45,
+        "metro_stations_count": 0,
+        "has_metro": false,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_31",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.20405724999999,
+              28.642450750000002
+            ],
+            [
+              77.20405724999999,
+              28.6483686
+            ],
+            [
+              77.1972321,
+              28.6483686
+            ],
+            [
+              77.1972321,
+              28.642450750000002
+            ],
+            [
+              77.20405724999999,
+              28.642450750000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_31",
+        "name": "Raisina Fringe",
+        "row": 5,
+        "col": 0,
+        "land_use": "residential",
+        "housing_units_total": 2880,
+        "housing_units_occupied": 2534,
+        "jobs_capacity": 765,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.65,
+        "center_lon": 77.200645,
+        "center_lat": 28.64541,
+        "real_buildings_count": 274,
+        "metro_stations_count": 1,
+        "has_metro": true,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_32",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21088239999999,
+              28.642450750000002
+            ],
+            [
+              77.21088239999999,
+              28.6483686
+            ],
+            [
+              77.20405724999999,
+              28.6483686
+            ],
+            [
+              77.20405724999999,
+              28.642450750000002
+            ],
+            [
+              77.21088239999999,
+              28.642450750000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_32",
+        "name": "National Archives Node",
+        "row": 5,
+        "col": 1,
+        "land_use": "residential",
+        "housing_units_total": 3112,
+        "housing_units_occupied": 2738,
+        "jobs_capacity": 150,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.6,
+        "center_lon": 77.20747,
+        "center_lat": 28.64541,
+        "real_buildings_count": 266,
+        "metro_stations_count": 0,
+        "has_metro": false,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_33",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21770755,
+              28.642450750000002
+            ],
+            [
+              77.21770755,
+              28.6483686
+            ],
+            [
+              77.2108824,
+              28.6483686
+            ],
+            [
+              77.2108824,
+              28.642450750000002
+            ],
+            [
+              77.21770755,
+              28.642450750000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_33",
+        "name": "Rajpath Hexagon North",
+        "row": 5,
+        "col": 2,
+        "land_use": "residential",
+        "housing_units_total": 1444,
+        "housing_units_occupied": 1270,
+        "jobs_capacity": 30,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.66,
+        "center_lon": 77.214295,
+        "center_lat": 28.64541,
+        "real_buildings_count": 121,
+        "metro_stations_count": 0,
+        "has_metro": false,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_34",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.2245327,
+              28.642450750000002
+            ],
+            [
+              77.2245327,
+              28.6483686
+            ],
+            [
+              77.21770755,
+              28.6483686
+            ],
+            [
+              77.21770755,
+              28.642450750000002
+            ],
+            [
+              77.2245327,
+              28.642450750000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_34",
+        "name": "Kasturba Gandhi South",
+        "row": 5,
+        "col": 3,
+        "land_use": "residential",
+        "housing_units_total": 360,
+        "housing_units_occupied": 316,
+        "jobs_capacity": 135,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.81,
+        "center_lon": 77.22112,
+        "center_lat": 28.64541,
+        "real_buildings_count": 36,
+        "metro_stations_count": 2,
+        "has_metro": true,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_35",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.23135785,
+              28.642450750000002
+            ],
+            [
+              77.23135785,
+              28.6483686
+            ],
+            [
+              77.2245327,
+              28.6483686
+            ],
+            [
+              77.2245327,
+              28.642450750000002
+            ],
+            [
+              77.23135785,
+              28.642450750000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_35",
+        "name": "Purana Qila West",
+        "row": 5,
+        "col": 4,
+        "land_use": "residential",
+        "housing_units_total": 360,
+        "housing_units_occupied": 316,
+        "jobs_capacity": 135,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.6,
+        "center_lon": 77.227945,
+        "center_lat": 28.64541,
+        "real_buildings_count": 36,
+        "metro_stations_count": 0,
+        "has_metro": false,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_36",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.238183,
+              28.642450750000002
+            ],
+            [
+              77.238183,
+              28.6483686
+            ],
+            [
+              77.23135785000001,
+              28.6483686
+            ],
+            [
+              77.23135785000001,
+              28.642450750000002
+            ],
+            [
+              77.238183,
+              28.642450750000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_36",
+        "name": "Pragati Maidan West",
+        "row": 5,
+        "col": 5,
+        "land_use": "residential",
+        "housing_units_total": 132,
+        "housing_units_occupied": 116,
+        "jobs_capacity": 45,
+        "baseline_monthly_rent": 23000,
+        "current_rent": 23000,
+        "access_score": 0.5,
+        "center_lon": 77.23477,
+        "center_lat": 28.64541,
+        "real_buildings_count": 13,
+        "metro_stations_count": 0,
+        "has_metro": false,
         "data_quality": "real_osm_ingested"
       }
     }

@@ -1,16 +1,17 @@
 {
   "dataset_id": "real-delhi-cp-v1",
-  "label": "Central Delhi (Connaught Place & Barakhamba) \u2014 Real OpenStreetMap Data",
+  "label": "Central Delhi (Connaught Place & Metro Corridor) \u2014 Real OpenStreetMap Data",
   "geography": "New Delhi, NCT, India",
   "crs": "EPSG:4326",
   "center": [
     77.2177,
     28.6304
   ],
-  "zone_count": 25,
-  "total_osm_buildings": 1083,
-  "total_osm_road_nodes": 464,
-  "total_osm_road_edges": 971,
+  "zone_count": 36,
+  "total_osm_buildings": 3907,
+  "total_osm_road_nodes": 1933,
+  "total_osm_road_edges": 4525,
+  "metro_stations_count": 14,
   "source": "OpenStreetMap contributors (ODbL License)",
-  "ingested_at": "2026-11-21T19:06:55.031384+00:00"
+  "ingested_at": "2026-11-21T19:18:08.826801+00:00"
 }

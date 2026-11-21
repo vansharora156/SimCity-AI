@@ -868,5 +868,295 @@
       }
     ],
     "created_at": "2026-11-21T19:09:56.746991+00:00"
+  },
+  "93ee9f6e-8963-460b-be26-bc5396a5ee1b": {
+    "scenario_id": "93ee9f6e-8963-460b-be26-bc5396a5ee1b",
+    "name": "Integration Test Scenario",
+    "dataset_id": "synthetic-6x6-v1",
+    "description": "Automated integration test",
+    "policy_changes": [
+      {
+        "change_id": "be948d6f-9db5-419b-bbfe-2b5d9edd9180",
+        "scenario_id": "93ee9f6e-8963-460b-be26-bc5396a5ee1b",
+        "policy_type": "rezone",
+        "effective_year": 2,
+        "construction_lag_years": 1,
+        "attributes": {
+          "new_land_use": "residential",
+          "additional_housing_units": 100
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                77.205,
+                28.61
+              ],
+              [
+                77.225,
+                28.61
+              ],
+              [
+                77.225,
+                28.625
+              ],
+              [
+                77.205,
+                28.625
+              ],
+              [
+                77.205,
+                28.61
+              ]
+            ]
+          ]
+        },
+        "affected_zones": [
+          {
+            "zone_id": "Z16",
+            "row": 2,
+            "col": 3,
+            "overlap_ratio": 0.39,
+            "original_land_use": "mixed_use",
+            "original_housing_units": 90,
+            "original_jobs_capacity": 149
+          },
+          {
+            "zone_id": "Z17",
+            "row": 2,
+            "col": 4,
+            "overlap_ratio": 0.234,
+            "original_land_use": "mixed_use",
+            "original_housing_units": 98,
+            "original_jobs_capacity": 177
+          },
+          {
+            "zone_id": "Z21",
+            "row": 3,
+            "col": 2,
+            "overlap_ratio": 0.4,
+            "original_land_use": "commercial",
+            "original_housing_units": 0,
+            "original_jobs_capacity": 255
+          },
+          {
+            "zone_id": "Z22",
+            "row": 3,
+            "col": 3,
+            "overlap_ratio": 1.0,
+            "original_land_use": "mixed_use",
+            "original_housing_units": 103,
+            "original_jobs_capacity": 164
+          },
+          {
+            "zone_id": "Z23",
+            "row": 3,
+            "col": 4,
+            "overlap_ratio": 0.6,
+            "original_land_use": "residential",
+            "original_housing_units": 157,
+            "original_jobs_capacity": 26
+          }
+        ],
+        "created_at": "2026-11-21T19:20:37.708942+00:00"
+      }
+    ],
+    "created_at": "2026-11-21T19:20:37.637562+00:00"
+  },
+  "e8b28875-21d0-4e88-8572-c62efdc892e1": {
+    "scenario_id": "e8b28875-21d0-4e88-8572-c62efdc892e1",
+    "name": "Bad Geometry Test",
+    "dataset_id": "synthetic-6x6-v1",
+    "description": "Evaluate rezoning commercial/industrial fringe into high-density residential",
+    "policy_changes": [],
+    "created_at": "2026-11-21T19:20:37.788755+00:00"
+  },
+  "d754d2f0-1e2a-44d7-b8f1-139b15b1eaee": {
+    "scenario_id": "d754d2f0-1e2a-44d7-b8f1-139b15b1eaee",
+    "name": "Run Lifecycle Scenario",
+    "dataset_id": "synthetic-6x6-v1",
+    "description": "Evaluate rezoning commercial/industrial fringe into high-density residential",
+    "policy_changes": [
+      {
+        "change_id": "b480592b-8517-41b3-b1c7-38587cb422dd",
+        "scenario_id": "d754d2f0-1e2a-44d7-b8f1-139b15b1eaee",
+        "policy_type": "rezone",
+        "effective_year": 2,
+        "construction_lag_years": 0,
+        "attributes": {
+          "additional_housing_units": 80,
+          "new_land_use": "residential"
+        },
+        "geometry": null,
+        "affected_zones": [
+          {
+            "zone_id": "Z10",
+            "row": 1,
+            "col": 3,
+            "overlap_ratio": 1.0,
+            "original_land_use": "residential",
+            "original_housing_units": 220,
+            "original_jobs_capacity": 29
+          },
+          {
+            "zone_id": "Z11",
+            "row": 1,
+            "col": 4,
+            "overlap_ratio": 1.0,
+            "original_land_use": "residential",
+            "original_housing_units": 148,
+            "original_jobs_capacity": 11
+          }
+        ],
+        "created_at": "2026-11-21T19:20:37.950420+00:00"
+      }
+    ],
+    "created_at": "2026-11-21T19:20:37.868583+00:00"
+  },
+  "6441b415-e6f9-4daf-b238-12ac5bccd84a": {
+    "scenario_id": "6441b415-e6f9-4daf-b238-12ac5bccd84a",
+    "name": "Integration Test Scenario",
+    "dataset_id": "synthetic-6x6-v1",
+    "description": "Automated integration test",
+    "policy_changes": [
+      {
+        "change_id": "44198429-1be1-479e-9ad3-93df15625896",
+        "scenario_id": "6441b415-e6f9-4daf-b238-12ac5bccd84a",
+        "policy_type": "rezone",
+        "effective_year": 2,
+        "construction_lag_years": 1,
+        "attributes": {
+          "new_land_use": "residential",
+          "additional_housing_units": 100
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                77.205,
+                28.61
+              ],
+              [
+                77.225,
+                28.61
+              ],
+              [
+                77.225,
+                28.625
+              ],
+              [
+                77.205,
+                28.625
+              ],
+              [
+                77.205,
+                28.61
+              ]
+            ]
+          ]
+        },
+        "affected_zones": [
+          {
+            "zone_id": "Z16",
+            "row": 2,
+            "col": 3,
+            "overlap_ratio": 0.39,
+            "original_land_use": "mixed_use",
+            "original_housing_units": 90,
+            "original_jobs_capacity": 149
+          },
+          {
+            "zone_id": "Z17",
+            "row": 2,
+            "col": 4,
+            "overlap_ratio": 0.234,
+            "original_land_use": "mixed_use",
+            "original_housing_units": 98,
+            "original_jobs_capacity": 177
+          },
+          {
+            "zone_id": "Z21",
+            "row": 3,
+            "col": 2,
+            "overlap_ratio": 0.4,
+            "original_land_use": "commercial",
+            "original_housing_units": 0,
+            "original_jobs_capacity": 255
+          },
+          {
+            "zone_id": "Z22",
+            "row": 3,
+            "col": 3,
+            "overlap_ratio": 1.0,
+            "original_land_use": "mixed_use",
+            "original_housing_units": 103,
+            "original_jobs_capacity": 164
+          },
+          {
+            "zone_id": "Z23",
+            "row": 3,
+            "col": 4,
+            "overlap_ratio": 0.6,
+            "original_land_use": "residential",
+            "original_housing_units": 157,
+            "original_jobs_capacity": 26
+          }
+        ],
+        "created_at": "2026-11-21T19:21:03.835211+00:00"
+      }
+    ],
+    "created_at": "2026-11-21T19:21:03.752651+00:00"
+  },
+  "bb2ac350-1c69-4d1b-a720-fb58e9c1b3ce": {
+    "scenario_id": "bb2ac350-1c69-4d1b-a720-fb58e9c1b3ce",
+    "name": "Bad Geometry Test",
+    "dataset_id": "synthetic-6x6-v1",
+    "description": "Evaluate rezoning commercial/industrial fringe into high-density residential",
+    "policy_changes": [],
+    "created_at": "2026-11-21T19:21:03.918448+00:00"
+  },
+  "1727151b-a78e-4cac-b9bf-b02dd9ba1d11": {
+    "scenario_id": "1727151b-a78e-4cac-b9bf-b02dd9ba1d11",
+    "name": "Run Lifecycle Scenario",
+    "dataset_id": "synthetic-6x6-v1",
+    "description": "Evaluate rezoning commercial/industrial fringe into high-density residential",
+    "policy_changes": [
+      {
+        "change_id": "0e104448-3684-4a35-b022-fe50dbd35f13",
+        "scenario_id": "1727151b-a78e-4cac-b9bf-b02dd9ba1d11",
+        "policy_type": "rezone",
+        "effective_year": 2,
+        "construction_lag_years": 0,
+        "attributes": {
+          "additional_housing_units": 80,
+          "new_land_use": "residential"
+        },
+        "geometry": null,
+        "affected_zones": [
+          {
+            "zone_id": "Z10",
+            "row": 1,
+            "col": 3,
+            "overlap_ratio": 1.0,
+            "original_land_use": "residential",
+            "original_housing_units": 220,
+            "original_jobs_capacity": 29
+          },
+          {
+            "zone_id": "Z11",
+            "row": 1,
+            "col": 4,
+            "overlap_ratio": 1.0,
+            "original_land_use": "residential",
+            "original_housing_units": 148,
+            "original_jobs_capacity": 11
+          }
+        ],
+        "created_at": "2026-11-21T19:21:04.085083+00:00"
+      }
+    ],
+    "created_at": "2026-11-21T19:21:04.002146+00:00"
   }
 }

@@ -38,12 +38,22 @@ def test_list_datasets_and_zones():
     fc_syn = res_syn.json()
     assert len(fc_syn["features"]) == 36
 
-    # Test real Delhi OpenStreetMap dataset
+    # Test real Delhi OpenStreetMap dataset (expanded 36 zones, 3900+ buildings)
     res_delhi = client.get("/api/v1/datasets/real-delhi-cp-v1/zones")
     assert res_delhi.status_code == 200
     fc_delhi = res_delhi.json()
-    assert len(fc_delhi["features"]) == 25
+    assert len(fc_delhi["features"]) == 36
     assert fc_delhi["metadata"]["source"].startswith("OpenStreetMap")
+
+
+def test_live_realtime_metrics():
+    res = client.get("/api/v1/realtime/delhi")
+    assert res.status_code == 200
+    data = res.json()
+    assert data["status"] == "online"
+    assert "aqi_us" in data
+    assert "temperature_c" in data
+    assert "pm2_5" in data
 
 
 def test_scenario_creation_and_policy():

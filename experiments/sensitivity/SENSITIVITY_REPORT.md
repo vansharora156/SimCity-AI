@@ -1,9 +1,9 @@
 # SimCity AI — 10-Seed Multi-Scenario Sensitivity Report
 
-- **Generated:** 2026-11-21T19:10:00.356205+00:00
+- **Generated:** 2026-11-21T19:21:07.568126+00:00
 - **Agent Count:** 1000 households
 - **Horizon:** 10 years
-- **Elapsed Execution Time:** 1.06 seconds
+- **Elapsed Execution Time:** 1.03 seconds
 - **Tested Seeds:** `[42, 49, 56, 63, 70, 77, 84, 91, 98, 105]`
 
 ## Policy Intervention Evaluated

@@ -20,6 +20,7 @@ from backend.app.schemas.models import (
     ScenarioCreate,
     ScenarioResponse,
 )
+from backend.app.services.realtime_service import fetch_live_delhi_metrics
 from backend.app.services.scenario_service import ScenarioService
 from backend.app.workers.runner import JobManager
 
@@ -28,6 +29,12 @@ router = APIRouter(prefix="/api/v1")
 # Service singletons
 scenario_service = ScenarioService()
 job_manager = JobManager(scenario_service=scenario_service)
+
+
+@router.get("/realtime/delhi", tags=["Realtime"])
+def get_live_delhi_status() -> Dict[str, Any]:
+    """Get live real-time weather, AQI, and traffic conditions for Central Delhi."""
+    return fetch_live_delhi_metrics()
 
 
 @router.get("/health", tags=["System"])

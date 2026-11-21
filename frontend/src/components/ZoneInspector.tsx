@@ -1,6 +1,6 @@
 import React from "react";
 import { ZoneProperties } from "../types";
-import { MapPin, Home, Briefcase, IndianRupee, Navigation, CheckCircle2 } from "lucide-react";
+import { MapPin, Home, Briefcase, IndianRupee, Navigation, CheckCircle2, Train } from "lucide-react";
 
 interface ZoneInspectorProps {
   zone: ZoneProperties | null;
@@ -33,7 +33,14 @@ export const ZoneInspector: React.FC<ZoneInspectorProps> = ({ zone, activeYear }
             {zone.zone_id}
           </div>
           <div>
-            <h3 className="text-sm font-bold text-slate-100">{zone.name}</h3>
+            <h3 className="text-sm font-bold text-slate-100 flex items-center gap-1.5">
+              <span>{zone.name}</span>
+              {zone.has_metro && (
+                <span className="flex items-center gap-1 rounded bg-yellow-400/20 text-yellow-300 px-1.5 py-0.5 text-[10px] font-semibold border border-yellow-400/30">
+                  <Train className="h-3 w-3" /> Metro Station
+                </span>
+              )}
+            </h3>
             <span className="text-[11px] font-medium capitalize text-slate-400">
               {zone.land_use.replace("_", " ")} Zone
             </span>

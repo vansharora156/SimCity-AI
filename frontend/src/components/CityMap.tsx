@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { FeatureCollection, LandUse, PolicyChange, ZoneFeature, ZoneProperties } from "../types";
-import { Building2, Home, Landmark, Trees, Factory, Eye, Layers } from "lucide-react";
+import { Building2, Home, Landmark, Trees, Factory, Eye, Layers, Train } from "lucide-react";
 
 interface CityMapProps {
   zones: FeatureCollection | null;
@@ -152,11 +152,18 @@ export const CityMap: React.FC<CityMapProps> = ({
                   border: isSelected ? "2px solid #ffffff" : "1px solid rgba(255,255,255,0.15)",
                 }}
               >
-                {/* Zone ID and Land Use Icon */}
+                {/* Zone ID, Metro Icon and Land Use Icon */}
                 <div className="flex items-center justify-between text-white drop-shadow">
-                  <span className="font-mono text-xs font-bold tracking-tight">
-                    {zp.zone_id}
-                  </span>
+                  <div className="flex items-center gap-1">
+                    <span className="font-mono text-xs font-bold tracking-tight">
+                      {zp.zone_id}
+                    </span>
+                    {dynamicZ.has_metro && (
+                      <span title="Delhi Metro Subway Station" className="rounded bg-yellow-400/90 text-slate-950 p-0.5">
+                        <Train className="h-2.5 w-2.5" />
+                      </span>
+                    )}
+                  </div>
                   {zp.land_use === "residential" && <Home className="h-3.5 w-3.5 opacity-90" />}
                   {zp.land_use === "commercial" && <Building2 className="h-3.5 w-3.5 opacity-90" />}
                   {zp.land_use === "mixed_use" && <Landmark className="h-3.5 w-3.5 opacity-90" />}
@@ -180,8 +187,10 @@ export const CityMap: React.FC<CityMapProps> = ({
                     </div>
                   )}
 
-                  <div className="text-[9px] text-white/80 leading-none">
-                    {dynamicZ.housing_units_total > 0
+                  <div className="text-[9px] text-white/80 leading-none truncate">
+                    {dynamicZ.real_buildings_count !== undefined
+                      ? `${dynamicZ.real_buildings_count} bldgs · ${dynamicZ.housing_units_total}u`
+                      : dynamicZ.housing_units_total > 0
                       ? `${dynamicZ.housing_units_occupied}/${dynamicZ.housing_units_total}u`
                       : `${dynamicZ.jobs_capacity} jobs`}
                   </div>
