@@ -83,10 +83,10 @@ export const CityMap: React.FC<CityMapProps> = ({
         <div className="flex items-center gap-2">
           <Layers className="h-5 w-5 text-indigo-400" />
           <h2 className="text-base font-semibold text-slate-100">
-            Synthetic Urban Grid (6×6 · 36 Zones)
+            {zones.metadata?.label || "City Zoning Grid"}
           </h2>
-          <span className="rounded-full bg-indigo-500/10 px-2 py-0.5 text-xs font-medium text-indigo-400 border border-indigo-500/20">
-            EPSG:4326 WGS84
+          <span className="rounded-full bg-emerald-500/10 px-2 py-0.5 text-xs font-medium text-emerald-400 border border-emerald-500/20">
+            {zones.metadata?.dataset_id === "real-delhi-cp-v1" ? "Real OpenStreetMap Data" : "Synthetic Grid"}
           </span>
         </div>
 
@@ -118,7 +118,7 @@ export const CityMap: React.FC<CityMapProps> = ({
 
       {/* Grid Canvas Viewport */}
       <div className="relative flex items-center justify-center overflow-hidden rounded-xl bg-slate-950 p-4 border border-slate-800/50">
-        <div className="grid grid-cols-6 gap-2.5 p-2 w-full max-w-[620px]">
+        <div className={`grid ${zones.features.length <= 25 ? "grid-cols-5" : "grid-cols-6"} gap-2.5 p-2 w-full max-w-[620px]`}>
           {zones.features.map((f) => {
             const zp = f.properties;
             const dynamicZ = zoneYearMetrics?.[zp.zone_id] || zp;

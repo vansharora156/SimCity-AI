@@ -44,7 +44,7 @@ def health_check() -> Dict[str, Any]:
 @router.get("/datasets", response_model=List[DatasetListItem], tags=["Datasets"])
 def list_datasets() -> List[Dict[str, Any]]:
     """List available city datasets."""
-    return [scenario_service.get_dataset_info()]
+    return scenario_service.list_datasets()
 
 
 @router.get("/datasets/{dataset_id}/zones", tags=["Datasets"])

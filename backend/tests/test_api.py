@@ -30,14 +30,20 @@ def test_list_datasets_and_zones():
     res = client.get("/api/v1/datasets")
     assert res.status_code == 200
     datasets = res.json()
-    assert len(datasets) > 0
-    ds_id = datasets[0]["dataset_id"]
+    assert len(datasets) >= 2  # Real Delhi and Synthetic grid
 
-    res_zones = client.get(f"/api/v1/datasets/{ds_id}/zones")
-    assert res_zones.status_code == 200
-    fc = res_zones.json()
-    assert fc["type"] == "FeatureCollection"
-    assert len(fc["features"]) == 36
+    # Test synthetic dataset
+    res_syn = client.get("/api/v1/datasets/synthetic-6x6-v1/zones")
+    assert res_syn.status_code == 200
+    fc_syn = res_syn.json()
+    assert len(fc_syn["features"]) == 36
+
+    # Test real Delhi OpenStreetMap dataset
+    res_delhi = client.get("/api/v1/datasets/real-delhi-cp-v1/zones")
+    assert res_delhi.status_code == 200
+    fc_delhi = res_delhi.json()
+    assert len(fc_delhi["features"]) == 25
+    assert fc_delhi["metadata"]["source"].startswith("OpenStreetMap")
 
 
 def test_scenario_creation_and_policy():

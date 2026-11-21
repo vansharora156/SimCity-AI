@@ -56,11 +56,12 @@ class ScenarioService:
         self.runs: Dict[str, Dict[str, Any]] = {}
         self._load_state()
 
-        # Ensure synthetic dataset is generated
+        # Ensure datasets exist
         self.synthetic_geojson_path = self.data_dir / "synthetic" / "synthetic_city.geojson"
         if not self.synthetic_geojson_path.exists():
             save_synthetic_dataset(self.synthetic_geojson_path)
 
+        self.real_geojson_path = self.data_dir / "processed" / "real_delhi_zones.geojson"
         self._zones_gdf = load_synthetic_gdf(self.synthetic_geojson_path)
 
     def _load_state(self) -> None:
@@ -85,8 +86,45 @@ class ScenarioService:
         with open(self.runs_file, "w", encoding="utf-8") as f:
             json.dump(self.runs, f, indent=2)
 
+    def list_datasets(self) -> List[Dict[str, Any]]:
+        """List all available datasets (synthetic and real OSM)."""
+        datasets = []
+        # 1. Real Central Delhi
+        if self.real_geojson_path.exists():
+            try:
+                with open(self.real_geojson_path, "r", encoding="utf-8") as f:
+                    data = json.load(f)
+                    meta = data.get("metadata", {})
+                    datasets.append({
+                        "dataset_id": "real-delhi-cp-v1",
+                        "label": meta.get("label", "Central Delhi (Connaught Place) — Real OpenStreetMap"),
+                        "geography": meta.get("geography", "New Delhi, NCT, India"),
+                        "crs": "EPSG:4326",
+                        "zone_count": meta.get("zone_count", 25),
+                        "model_version": MODEL_VERSION,
+                    })
+            except Exception:
+                pass
+
+        # 2. Synthetic baseline
+        datasets.append(self.get_dataset_info(DEFAULT_DATASET_ID))
+        return datasets
+
     def get_dataset_info(self, dataset_id: str = DEFAULT_DATASET_ID) -> Dict[str, Any]:
         """Return dataset metadata."""
+        if dataset_id == "real-delhi-cp-v1" and self.real_geojson_path.exists():
+            with open(self.real_geojson_path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                meta = data.get("metadata", {})
+                return {
+                    "dataset_id": "real-delhi-cp-v1",
+                    "label": meta.get("label", "Central Delhi (Connaught Place) — Real OpenStreetMap"),
+                    "geography": meta.get("geography", "New Delhi, NCT, India"),
+                    "crs": "EPSG:4326",
+                    "zone_count": meta.get("zone_count", 25),
+                    "model_version": MODEL_VERSION,
+                }
+
         return {
             "dataset_id": DEFAULT_DATASET_ID,
             "label": "Synthetic 6x6 Urban Test Grid",
@@ -98,6 +136,10 @@ class ScenarioService:
 
     def get_dataset_zones(self, dataset_id: str = DEFAULT_DATASET_ID) -> Dict[str, Any]:
         """Return GeoJSON FeatureCollection for the dataset."""
+        if dataset_id == "real-delhi-cp-v1" and self.real_geojson_path.exists():
+            with open(self.real_geojson_path, "r", encoding="utf-8") as f:
+                return json.load(f)
+
         with open(self.synthetic_geojson_path, "r", encoding="utf-8") as f:
             return json.load(f)
 

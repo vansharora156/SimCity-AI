@@ -30,13 +30,14 @@ import {
 } from "lucide-react";
 
 export const App: React.FC = () => {
+  const [selectedDatasetId, setSelectedDatasetId] = useState<string>("real-delhi-cp-v1");
   const [zones, setZones] = useState<FeatureCollection | null>(null);
   const [selectedZone, setSelectedZone] = useState<ZoneProperties | null>(null);
   const [affectedZoneIds, setAffectedZoneIds] = useState<string[]>([
-    "Z13",
-    "Z14",
-    "Z19",
-    "Z20",
+    "DELHI_07",
+    "DELHI_08",
+    "DELHI_12",
+    "DELHI_13",
   ]);
   const [activeYear, setActiveYear] = useState<number>(0);
   const [colorMetric, setColorMetric] = useState<
@@ -51,7 +52,7 @@ export const App: React.FC = () => {
       new_land_use: "residential",
       additional_housing_units: 150,
     },
-    affected_zone_ids: ["Z13", "Z14", "Z19", "Z20"],
+    affected_zone_ids: ["DELHI_07", "DELHI_08", "DELHI_12", "DELHI_13"],
   });
 
   const [agentCount, setAgentCount] = useState<number>(1000);
@@ -63,28 +64,18 @@ export const App: React.FC = () => {
 
   // Initial data load and initial run
   useEffect(() => {
-    async function init() {
-      const fc = await fetchDatasetZones();
+    async function loadDataset(dsId: string) {
+      const fc = await fetchDatasetZones(dsId);
       setZones(fc);
       if (fc.features.length > 0) {
         setSelectedZone(fc.features[0].properties);
+        const sampleIds = fc.features.slice(5, 9).map((f) => f.properties.zone_id);
+        setAffectedZoneIds(sampleIds);
       }
-      // Run initial paired counterfactual automatically so user sees results immediately
-      executeSimulation(fc, [
-        {
-          policy_type: "rezone",
-          effective_year: 2,
-          construction_lag_years: 1,
-          attributes: {
-            new_land_use: "residential",
-            additional_housing_units: 150,
-          },
-          affected_zone_ids: ["Z13", "Z14", "Z19", "Z20"],
-        },
-      ]);
+      executeSimulation(fc, undefined, dsId);
     }
-    init();
-  }, []);
+    loadDataset(selectedDatasetId);
+  }, [selectedDatasetId]);
 
   const handleToggleZoneInPolicy = (zoneId: string) => {
     setAffectedZoneIds((prev) =>
@@ -102,10 +93,12 @@ export const App: React.FC = () => {
 
   const executeSimulation = async (
     customZones?: FeatureCollection,
-    customPolicies?: PolicyChange[]
+    customPolicies?: PolicyChange[],
+    dsId?: string
   ) => {
     setIsRunning(true);
     setProgressPct(10);
+    const targetDs = dsId || selectedDatasetId;
 
     const activePolicies = customPolicies || [
       {
@@ -116,7 +109,7 @@ export const App: React.FC = () => {
 
     try {
       // 1. Create scenario
-      const sc = await createScenario("User Interactive Scenario");
+      const sc = await createScenario("User Interactive Scenario", targetDs);
       setProgressPct(30);
 
       // 2. Add policy
@@ -191,12 +184,26 @@ export const App: React.FC = () => {
           </div>
 
           <div className="flex items-center gap-3">
+            {/* Dataset Switcher */}
+            <select
+              value={selectedDatasetId}
+              onChange={(e) => setSelectedDatasetId(e.target.value)}
+              className="rounded-xl border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-200 focus:border-indigo-500 focus:outline-none"
+            >
+              <option value="real-delhi-cp-v1">
+                Central Delhi (Connaught Place) — Real OpenStreetMap (1,083 Buildings)
+              </option>
+              <option value="synthetic-6x6-v1">
+                Synthetic 6×6 Urban Grid (Benchmark)
+              </option>
+            </select>
+
             <button
               onClick={() => setIsAssumptionsOpen(true)}
               className="flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-300 hover:bg-slate-800 hover:text-white transition shadow-sm"
             >
               <Info className="h-3.5 w-3.5 text-indigo-400" />
-              <span>Assumptions & Data Provenance</span>
+              <span>Provenance & Manifest</span>
             </button>
 
             <button

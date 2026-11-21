@@ -2,9 +2,34 @@ import { FeatureCollection, PolicyChange, RunResults, ZoneProperties } from "./t
 
 const API_BASE = "http://localhost:8000/api/v1";
 
-export async function fetchDatasetZones(): Promise<FeatureCollection> {
+export async function fetchDatasets(): Promise<any[]> {
   try {
-    const res = await fetch(`${API_BASE}/datasets/synthetic-6x6-v1/zones`);
+    const res = await fetch(`${API_BASE}/datasets`);
+    if (res.ok) {
+      return await res.json();
+    }
+  } catch (e) {
+    console.warn("Backend not reached for datasets list:", e);
+  }
+  return [
+    {
+      dataset_id: "real-delhi-cp-v1",
+      label: "Central Delhi (Connaught Place) — Real OpenStreetMap Data",
+      geography: "New Delhi, NCT, India",
+      zone_count: 25,
+    },
+    {
+      dataset_id: "synthetic-6x6-v1",
+      label: "Synthetic 6x6 Urban Test Grid",
+      geography: "Synthetic Metropole",
+      zone_count: 36,
+    },
+  ];
+}
+
+export async function fetchDatasetZones(datasetId: string = "real-delhi-cp-v1"): Promise<FeatureCollection> {
+  try {
+    const res = await fetch(`${API_BASE}/datasets/${datasetId}/zones`);
     if (res.ok) {
       return await res.json();
     }
@@ -14,12 +39,12 @@ export async function fetchDatasetZones(): Promise<FeatureCollection> {
   return generateClientZones();
 }
 
-export async function createScenario(name: string, description?: string): Promise<{ scenario_id: string }> {
+export async function createScenario(name: string, datasetId: string = "real-delhi-cp-v1", description?: string): Promise<{ scenario_id: string }> {
   try {
     const res = await fetch(`${API_BASE}/scenarios`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ name, dataset_id: "synthetic-6x6-v1", description }),
+      body: JSON.stringify({ name, dataset_id: datasetId, description }),
     });
     if (res.ok) {
       return await res.json();

@@ -16,6 +16,7 @@ export interface ZoneProperties {
   center_lon: number;
   center_lat: number;
   data_quality?: string;
+  real_buildings_count?: number;
   population?: number;
   mean_commute_min?: number;
   cost_burdened_pct?: number;

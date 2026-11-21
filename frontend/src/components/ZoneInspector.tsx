@@ -78,13 +78,15 @@ export const ZoneInspector: React.FC<ZoneInspectorProps> = ({ zone, activeYear }
         <div className="rounded-xl bg-slate-950/80 p-3 border border-slate-800/60">
           <div className="flex items-center gap-1.5 text-slate-400 mb-1">
             <Briefcase className="h-3.5 w-3.5 text-amber-400" />
-            <span>Jobs Capacity:</span>
+            <span>Jobs / Buildings:</span>
           </div>
           <div className="font-mono text-base font-bold text-slate-100">
-            {zone.jobs_capacity.toLocaleString()} jobs
+            {zone.real_buildings_count !== undefined
+              ? `${zone.real_buildings_count} OSM bldgs`
+              : `${zone.jobs_capacity.toLocaleString()} jobs`}
           </div>
           <div className="text-[10px] text-slate-400">
-            Employment node
+            {zone.real_buildings_count !== undefined ? `${zone.jobs_capacity} jobs capacity` : "Employment node"}
           </div>
         </div>
 

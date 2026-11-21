@@ -1,0 +1,1221 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "dataset_id": "real-delhi-cp-v1",
+    "label": "Central Delhi (Connaught Place & Barakhamba) \u2014 Real OpenStreetMap Data",
+    "geography": "New Delhi, NCT, India",
+    "crs": "EPSG:4326",
+    "center": [
+      77.2177,
+      28.6304
+    ],
+    "zone_count": 25,
+    "total_osm_buildings": 1083,
+    "total_osm_road_nodes": 464,
+    "total_osm_road_edges": 971,
+    "source": "OpenStreetMap contributors (ODbL License)",
+    "ingested_at": "2026-11-21T19:06:55.031384+00:00"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "DELHI_01",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21146884,
+              28.6214335
+            ],
+            [
+              77.21146884,
+              28.62501026
+            ],
+            [
+              77.2074834,
+              28.62501026
+            ],
+            [
+              77.2074834,
+              28.6214335
+            ],
+            [
+              77.21146884,
+              28.6214335
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_01",
+        "name": "Delhi Sector 01 (R0, C0)",
+        "row": 0,
+        "col": 0,
+        "land_use": "residential",
+        "housing_units_total": 376,
+        "housing_units_occupied": 319,
+        "jobs_capacity": 20,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.56,
+        "center_lon": 77.209476,
+        "center_lat": 28.623222,
+        "real_buildings_count": 47,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_02",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21545427999999,
+              28.6214335
+            ],
+            [
+              77.21545427999999,
+              28.62501026
+            ],
+            [
+              77.21146884,
+              28.62501026
+            ],
+            [
+              77.21146884,
+              28.6214335
+            ],
+            [
+              77.21545427999999,
+              28.6214335
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_02",
+        "name": "Delhi Sector 02 (R0, C1)",
+        "row": 0,
+        "col": 1,
+        "land_use": "residential",
+        "housing_units_total": 136,
+        "housing_units_occupied": 115,
+        "jobs_capacity": 80,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.67,
+        "center_lon": 77.213462,
+        "center_lat": 28.623222,
+        "real_buildings_count": 17,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_03",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21943972,
+              28.6214335
+            ],
+            [
+              77.21943972,
+              28.62501026
+            ],
+            [
+              77.21545428,
+              28.62501026
+            ],
+            [
+              77.21545428,
+              28.6214335
+            ],
+            [
+              77.21943972,
+              28.6214335
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_03",
+        "name": "Delhi Sector 03 (R0, C2)",
+        "row": 0,
+        "col": 2,
+        "land_use": "residential",
+        "housing_units_total": 216,
+        "housing_units_occupied": 183,
+        "jobs_capacity": 20,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.71,
+        "center_lon": 77.217447,
+        "center_lat": 28.623222,
+        "real_buildings_count": 27,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_04",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.22342515999999,
+              28.6214335
+            ],
+            [
+              77.22342515999999,
+              28.62501026
+            ],
+            [
+              77.21943972,
+              28.62501026
+            ],
+            [
+              77.21943972,
+              28.6214335
+            ],
+            [
+              77.22342515999999,
+              28.6214335
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_04",
+        "name": "Delhi Sector 04 (R0, C3)",
+        "row": 0,
+        "col": 3,
+        "land_use": "residential",
+        "housing_units_total": 304,
+        "housing_units_occupied": 258,
+        "jobs_capacity": 20,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.68,
+        "center_lon": 77.221432,
+        "center_lat": 28.623222,
+        "real_buildings_count": 38,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_05",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.2274106,
+              28.6214335
+            ],
+            [
+              77.2274106,
+              28.62501026
+            ],
+            [
+              77.22342516,
+              28.62501026
+            ],
+            [
+              77.22342516,
+              28.6214335
+            ],
+            [
+              77.2274106,
+              28.6214335
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_05",
+        "name": "Delhi Sector 05 (R0, C4)",
+        "row": 0,
+        "col": 4,
+        "land_use": "residential",
+        "housing_units_total": 176,
+        "housing_units_occupied": 149,
+        "jobs_capacity": 20,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.58,
+        "center_lon": 77.225418,
+        "center_lat": 28.623222,
+        "real_buildings_count": 22,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_06",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21146884,
+              28.62501026
+            ],
+            [
+              77.21146884,
+              28.62858702
+            ],
+            [
+              77.2074834,
+              28.62858702
+            ],
+            [
+              77.2074834,
+              28.62501026
+            ],
+            [
+              77.21146884,
+              28.62501026
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_06",
+        "name": "Delhi Sector 06 (R1, C0)",
+        "row": 1,
+        "col": 0,
+        "land_use": "residential",
+        "housing_units_total": 296,
+        "housing_units_occupied": 251,
+        "jobs_capacity": 100,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.64,
+        "center_lon": 77.209476,
+        "center_lat": 28.626799,
+        "real_buildings_count": 37,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_07",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21545427999999,
+              28.62501026
+            ],
+            [
+              77.21545427999999,
+              28.62858702
+            ],
+            [
+              77.21146884,
+              28.62858702
+            ],
+            [
+              77.21146884,
+              28.62501026
+            ],
+            [
+              77.21545427999999,
+              28.62501026
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_07",
+        "name": "Delhi Sector 07 (R1, C1)",
+        "row": 1,
+        "col": 1,
+        "land_use": "residential",
+        "housing_units_total": 248,
+        "housing_units_occupied": 210,
+        "jobs_capacity": 200,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.78,
+        "center_lon": 77.213462,
+        "center_lat": 28.626799,
+        "real_buildings_count": 31,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_08",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21943972,
+              28.62501026
+            ],
+            [
+              77.21943972,
+              28.62858702
+            ],
+            [
+              77.21545428,
+              28.62858702
+            ],
+            [
+              77.21545428,
+              28.62501026
+            ],
+            [
+              77.21943972,
+              28.62501026
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_08",
+        "name": "Delhi Sector 08 (R1, C2)",
+        "row": 1,
+        "col": 2,
+        "land_use": "residential",
+        "housing_units_total": 176,
+        "housing_units_occupied": 149,
+        "jobs_capacity": 20,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.86,
+        "center_lon": 77.217447,
+        "center_lat": 28.626799,
+        "real_buildings_count": 22,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_09",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.22342515999999,
+              28.62501026
+            ],
+            [
+              77.22342515999999,
+              28.62858702
+            ],
+            [
+              77.21943972,
+              28.62858702
+            ],
+            [
+              77.21943972,
+              28.62501026
+            ],
+            [
+              77.22342515999999,
+              28.62501026
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_09",
+        "name": "Delhi Sector 09 (R1, C3)",
+        "row": 1,
+        "col": 3,
+        "land_use": "residential",
+        "housing_units_total": 352,
+        "housing_units_occupied": 299,
+        "jobs_capacity": 120,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.79,
+        "center_lon": 77.221432,
+        "center_lat": 28.626799,
+        "real_buildings_count": 44,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.2274106,
+              28.62501026
+            ],
+            [
+              77.2274106,
+              28.62858702
+            ],
+            [
+              77.22342516,
+              28.62858702
+            ],
+            [
+              77.22342516,
+              28.62501026
+            ],
+            [
+              77.2274106,
+              28.62501026
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_10",
+        "name": "Delhi Sector 10 (R1, C4)",
+        "row": 1,
+        "col": 4,
+        "land_use": "residential",
+        "housing_units_total": 392,
+        "housing_units_occupied": 333,
+        "jobs_capacity": 60,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.66,
+        "center_lon": 77.225418,
+        "center_lat": 28.626799,
+        "real_buildings_count": 49,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21146884,
+              28.628587019999998
+            ],
+            [
+              77.21146884,
+              28.63216378
+            ],
+            [
+              77.2074834,
+              28.63216378
+            ],
+            [
+              77.2074834,
+              28.628587019999998
+            ],
+            [
+              77.21146884,
+              28.628587019999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_11",
+        "name": "Delhi Sector 11 (R2, C0)",
+        "row": 2,
+        "col": 0,
+        "land_use": "residential",
+        "housing_units_total": 560,
+        "housing_units_occupied": 476,
+        "jobs_capacity": 20,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.67,
+        "center_lon": 77.209476,
+        "center_lat": 28.630375,
+        "real_buildings_count": 70,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21545427999999,
+              28.628587019999998
+            ],
+            [
+              77.21545427999999,
+              28.63216378
+            ],
+            [
+              77.21146884,
+              28.63216378
+            ],
+            [
+              77.21146884,
+              28.628587019999998
+            ],
+            [
+              77.21545427999999,
+              28.628587019999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_12",
+        "name": "Delhi Sector 12 (R2, C1)",
+        "row": 2,
+        "col": 1,
+        "land_use": "residential",
+        "housing_units_total": 424,
+        "housing_units_occupied": 360,
+        "jobs_capacity": 80,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.83,
+        "center_lon": 77.213462,
+        "center_lat": 28.630375,
+        "real_buildings_count": 53,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21943972,
+              28.628587019999998
+            ],
+            [
+              77.21943972,
+              28.63216378
+            ],
+            [
+              77.21545428,
+              28.63216378
+            ],
+            [
+              77.21545428,
+              28.628587019999998
+            ],
+            [
+              77.21943972,
+              28.628587019999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_13",
+        "name": "Delhi Sector 13 (R2, C2)",
+        "row": 2,
+        "col": 2,
+        "land_use": "residential",
+        "housing_units_total": 280,
+        "housing_units_occupied": 238,
+        "jobs_capacity": 320,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.99,
+        "center_lon": 77.217447,
+        "center_lat": 28.630375,
+        "real_buildings_count": 35,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_14",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.22342515999999,
+              28.628587019999998
+            ],
+            [
+              77.22342515999999,
+              28.63216378
+            ],
+            [
+              77.21943972,
+              28.63216378
+            ],
+            [
+              77.21943972,
+              28.628587019999998
+            ],
+            [
+              77.22342515999999,
+              28.628587019999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_14",
+        "name": "Delhi Sector 14 (R2, C3)",
+        "row": 2,
+        "col": 3,
+        "land_use": "commercial",
+        "housing_units_total": 44,
+        "housing_units_occupied": 37,
+        "jobs_capacity": 1085,
+        "baseline_monthly_rent": 28000,
+        "current_rent": 28000,
+        "access_score": 0.85,
+        "center_lon": 77.221432,
+        "center_lat": 28.630375,
+        "real_buildings_count": 31,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_15",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.2274106,
+              28.628587019999998
+            ],
+            [
+              77.2274106,
+              28.63216378
+            ],
+            [
+              77.22342516,
+              28.63216378
+            ],
+            [
+              77.22342516,
+              28.628587019999998
+            ],
+            [
+              77.2274106,
+              28.628587019999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_15",
+        "name": "Delhi Sector 15 (R2, C4)",
+        "row": 2,
+        "col": 4,
+        "land_use": "residential",
+        "housing_units_total": 208,
+        "housing_units_occupied": 176,
+        "jobs_capacity": 100,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.69,
+        "center_lon": 77.225418,
+        "center_lat": 28.630375,
+        "real_buildings_count": 26,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_16",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21146884,
+              28.63216378
+            ],
+            [
+              77.21146884,
+              28.63574054
+            ],
+            [
+              77.2074834,
+              28.63574054
+            ],
+            [
+              77.2074834,
+              28.63216378
+            ],
+            [
+              77.21146884,
+              28.63216378
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_16",
+        "name": "Delhi Sector 16 (R3, C0)",
+        "row": 3,
+        "col": 0,
+        "land_use": "residential",
+        "housing_units_total": 704,
+        "housing_units_occupied": 598,
+        "jobs_capacity": 40,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.64,
+        "center_lon": 77.209476,
+        "center_lat": 28.633952,
+        "real_buildings_count": 88,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_17",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21545427999999,
+              28.63216378
+            ],
+            [
+              77.21545427999999,
+              28.63574054
+            ],
+            [
+              77.21146884,
+              28.63574054
+            ],
+            [
+              77.21146884,
+              28.63216378
+            ],
+            [
+              77.21545427999999,
+              28.63216378
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_17",
+        "name": "Delhi Sector 17 (R3, C1)",
+        "row": 3,
+        "col": 1,
+        "land_use": "residential",
+        "housing_units_total": 280,
+        "housing_units_occupied": 238,
+        "jobs_capacity": 40,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.78,
+        "center_lon": 77.213462,
+        "center_lat": 28.633952,
+        "real_buildings_count": 35,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_18",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21943972,
+              28.63216378
+            ],
+            [
+              77.21943972,
+              28.63574054
+            ],
+            [
+              77.21545428,
+              28.63574054
+            ],
+            [
+              77.21545428,
+              28.63216378
+            ],
+            [
+              77.21943972,
+              28.63216378
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_18",
+        "name": "Delhi Sector 18 (R3, C2)",
+        "row": 3,
+        "col": 2,
+        "land_use": "residential",
+        "housing_units_total": 288,
+        "housing_units_occupied": 244,
+        "jobs_capacity": 320,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.86,
+        "center_lon": 77.217447,
+        "center_lat": 28.633952,
+        "real_buildings_count": 36,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_19",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.22342515999999,
+              28.63216378
+            ],
+            [
+              77.22342515999999,
+              28.63574054
+            ],
+            [
+              77.21943972,
+              28.63574054
+            ],
+            [
+              77.21943972,
+              28.63216378
+            ],
+            [
+              77.22342515999999,
+              28.63216378
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_19",
+        "name": "Delhi Sector 19 (R3, C3)",
+        "row": 3,
+        "col": 3,
+        "land_use": "mixed_use",
+        "housing_units_total": 185,
+        "housing_units_occupied": 157,
+        "jobs_capacity": 925,
+        "baseline_monthly_rent": 25000,
+        "current_rent": 25000,
+        "access_score": 0.79,
+        "center_lon": 77.221432,
+        "center_lat": 28.633952,
+        "real_buildings_count": 37,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_20",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.2274106,
+              28.63216378
+            ],
+            [
+              77.2274106,
+              28.63574054
+            ],
+            [
+              77.22342516,
+              28.63574054
+            ],
+            [
+              77.22342516,
+              28.63216378
+            ],
+            [
+              77.2274106,
+              28.63216378
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_20",
+        "name": "Delhi Sector 20 (R3, C4)",
+        "row": 3,
+        "col": 4,
+        "land_use": "residential",
+        "housing_units_total": 344,
+        "housing_units_occupied": 292,
+        "jobs_capacity": 200,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.66,
+        "center_lon": 77.225418,
+        "center_lat": 28.633952,
+        "real_buildings_count": 43,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_21",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21146884,
+              28.635740539999997
+            ],
+            [
+              77.21146884,
+              28.6393173
+            ],
+            [
+              77.2074834,
+              28.6393173
+            ],
+            [
+              77.2074834,
+              28.635740539999997
+            ],
+            [
+              77.21146884,
+              28.635740539999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_21",
+        "name": "Delhi Sector 21 (R4, C0)",
+        "row": 4,
+        "col": 0,
+        "land_use": "residential",
+        "housing_units_total": 528,
+        "housing_units_occupied": 448,
+        "jobs_capacity": 220,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.56,
+        "center_lon": 77.209476,
+        "center_lat": 28.637529,
+        "real_buildings_count": 66,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_22",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21545427999999,
+              28.635740539999997
+            ],
+            [
+              77.21545427999999,
+              28.6393173
+            ],
+            [
+              77.21146884,
+              28.6393173
+            ],
+            [
+              77.21146884,
+              28.635740539999997
+            ],
+            [
+              77.21545427999999,
+              28.635740539999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_22",
+        "name": "Delhi Sector 22 (R4, C1)",
+        "row": 4,
+        "col": 1,
+        "land_use": "residential",
+        "housing_units_total": 480,
+        "housing_units_occupied": 408,
+        "jobs_capacity": 20,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.67,
+        "center_lon": 77.213462,
+        "center_lat": 28.637529,
+        "real_buildings_count": 60,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_23",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21943972,
+              28.635740539999997
+            ],
+            [
+              77.21943972,
+              28.6393173
+            ],
+            [
+              77.21545428,
+              28.6393173
+            ],
+            [
+              77.21545428,
+              28.635740539999997
+            ],
+            [
+              77.21943972,
+              28.635740539999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_23",
+        "name": "Delhi Sector 23 (R4, C2)",
+        "row": 4,
+        "col": 2,
+        "land_use": "residential",
+        "housing_units_total": 256,
+        "housing_units_occupied": 217,
+        "jobs_capacity": 20,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.71,
+        "center_lon": 77.217447,
+        "center_lat": 28.637529,
+        "real_buildings_count": 32,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_24",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.22342515999999,
+              28.635740539999997
+            ],
+            [
+              77.22342515999999,
+              28.6393173
+            ],
+            [
+              77.21943972,
+              28.6393173
+            ],
+            [
+              77.21943972,
+              28.635740539999997
+            ],
+            [
+              77.22342515999999,
+              28.635740539999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_24",
+        "name": "Delhi Sector 24 (R4, C3)",
+        "row": 4,
+        "col": 3,
+        "land_use": "residential",
+        "housing_units_total": 176,
+        "housing_units_occupied": 149,
+        "jobs_capacity": 20,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.68,
+        "center_lon": 77.221432,
+        "center_lat": 28.637529,
+        "real_buildings_count": 22,
+        "data_quality": "real_osm_ingested"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DELHI_25",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.2274106,
+              28.635740539999997
+            ],
+            [
+              77.2274106,
+              28.6393173
+            ],
+            [
+              77.22342516,
+              28.6393173
+            ],
+            [
+              77.22342516,
+              28.635740539999997
+            ],
+            [
+              77.2274106,
+              28.635740539999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "DELHI_25",
+        "name": "Delhi Sector 25 (R4, C4)",
+        "row": 4,
+        "col": 4,
+        "land_use": "residential",
+        "housing_units_total": 328,
+        "housing_units_occupied": 278,
+        "jobs_capacity": 20,
+        "baseline_monthly_rent": 22000,
+        "current_rent": 22000,
+        "access_score": 0.58,
+        "center_lon": 77.225418,
+        "center_lat": 28.637529,
+        "real_buildings_count": 41,
+        "data_quality": "real_osm_ingested"
+      }
+    }
+  ]
+}
