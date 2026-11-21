@@ -1,0 +1,667 @@
+{
+  "seeds": [
+    42,
+    49,
+    56,
+    63,
+    70,
+    77,
+    84,
+    91,
+    98,
+    105
+  ],
+  "seed_count": 10,
+  "yearly_uncertainty": [
+    {
+      "year": 0,
+      "metrics": {
+        "total_population": {
+          "unit": "persons",
+          "baseline_mean": 2380.5,
+          "policy_mean": 2380.5,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "median_modeled_rent": {
+          "unit": "INR/month",
+          "baseline_mean": 18568.4,
+          "policy_mean": 18568.4,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "mean_commute_min": {
+          "unit": "minutes",
+          "baseline_mean": 12.38,
+          "policy_mean": 12.38,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "cost_burdened_share_pct": {
+          "unit": "% households",
+          "baseline_mean": 55.91,
+          "policy_mean": 55.91,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "relocation_rate_pct": {
+          "unit": "% households/year",
+          "baseline_mean": 0.0,
+          "policy_mean": 0.0,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "displacement_risk_pct": {
+          "unit": "% households",
+          "baseline_mean": 0.0,
+          "policy_mean": 0.0,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        }
+      }
+    },
+    {
+      "year": 1,
+      "metrics": {
+        "total_population": {
+          "unit": "persons",
+          "baseline_mean": 2380.5,
+          "policy_mean": 2380.5,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "median_modeled_rent": {
+          "unit": "INR/month",
+          "baseline_mean": 17875.12,
+          "policy_mean": 17875.12,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "mean_commute_min": {
+          "unit": "minutes",
+          "baseline_mean": 12.4,
+          "policy_mean": 12.4,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "cost_burdened_share_pct": {
+          "unit": "% households",
+          "baseline_mean": 53.32,
+          "policy_mean": 53.32,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "relocation_rate_pct": {
+          "unit": "% households/year",
+          "baseline_mean": 9.63,
+          "policy_mean": 9.63,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "displacement_risk_pct": {
+          "unit": "% households",
+          "baseline_mean": 8.93,
+          "policy_mean": 8.93,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        }
+      }
+    },
+    {
+      "year": 2,
+      "metrics": {
+        "total_population": {
+          "unit": "persons",
+          "baseline_mean": 2380.5,
+          "policy_mean": 2380.5,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "median_modeled_rent": {
+          "unit": "INR/month",
+          "baseline_mean": 17295.22,
+          "policy_mean": 17295.22,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "mean_commute_min": {
+          "unit": "minutes",
+          "baseline_mean": 12.42,
+          "policy_mean": 12.42,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "cost_burdened_share_pct": {
+          "unit": "% households",
+          "baseline_mean": 50.84,
+          "policy_mean": 50.84,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "relocation_rate_pct": {
+          "unit": "% households/year",
+          "baseline_mean": 9.34,
+          "policy_mean": 9.34,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "displacement_risk_pct": {
+          "unit": "% households",
+          "baseline_mean": 8.49,
+          "policy_mean": 8.49,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        }
+      }
+    },
+    {
+      "year": 3,
+      "metrics": {
+        "total_population": {
+          "unit": "persons",
+          "baseline_mean": 2380.5,
+          "policy_mean": 2380.5,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "median_modeled_rent": {
+          "unit": "INR/month",
+          "baseline_mean": 16722.79,
+          "policy_mean": 16670.05,
+          "delta_mean": -52.74,
+          "delta_std": 55.97,
+          "delta_p10": -136.95,
+          "delta_p90": 0.0
+        },
+        "mean_commute_min": {
+          "unit": "minutes",
+          "baseline_mean": 12.4,
+          "policy_mean": 12.4,
+          "delta_mean": -0.0,
+          "delta_std": 0.04,
+          "delta_p10": -0.03,
+          "delta_p90": 0.03
+        },
+        "cost_burdened_share_pct": {
+          "unit": "% households",
+          "baseline_mean": 48.77,
+          "policy_mean": 48.61,
+          "delta_mean": -0.16,
+          "delta_std": 0.44,
+          "delta_p10": -0.72,
+          "delta_p90": 0.33
+        },
+        "relocation_rate_pct": {
+          "unit": "% households/year",
+          "baseline_mean": 8.45,
+          "policy_mean": 8.38,
+          "delta_mean": -0.07,
+          "delta_std": 0.27,
+          "delta_p10": -0.41,
+          "delta_p90": 0.22
+        },
+        "displacement_risk_pct": {
+          "unit": "% households",
+          "baseline_mean": 8.06,
+          "policy_mean": 8.06,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        }
+      }
+    },
+    {
+      "year": 4,
+      "metrics": {
+        "total_population": {
+          "unit": "persons",
+          "baseline_mean": 2380.5,
+          "policy_mean": 2380.5,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "median_modeled_rent": {
+          "unit": "INR/month",
+          "baseline_mean": 16083.43,
+          "policy_mean": 15967.11,
+          "delta_mean": -116.32,
+          "delta_std": 116.4,
+          "delta_p10": -246.2,
+          "delta_p90": 34.5
+        },
+        "mean_commute_min": {
+          "unit": "minutes",
+          "baseline_mean": 12.39,
+          "policy_mean": 12.41,
+          "delta_mean": 0.02,
+          "delta_std": 0.06,
+          "delta_p10": -0.03,
+          "delta_p90": 0.09
+        },
+        "cost_burdened_share_pct": {
+          "unit": "% households",
+          "baseline_mean": 46.43,
+          "policy_mean": 46.35,
+          "delta_mean": -0.08,
+          "delta_std": 0.56,
+          "delta_p10": -0.65,
+          "delta_p90": 0.71
+        },
+        "relocation_rate_pct": {
+          "unit": "% households/year",
+          "baseline_mean": 8.54,
+          "policy_mean": 8.6,
+          "delta_mean": 0.06,
+          "delta_std": 1.38,
+          "delta_p10": -0.85,
+          "delta_p90": 1.81
+        },
+        "displacement_risk_pct": {
+          "unit": "% households",
+          "baseline_mean": 7.57,
+          "policy_mean": 7.41,
+          "delta_mean": -0.16,
+          "delta_std": 0.73,
+          "delta_p10": -1.2,
+          "delta_p90": 0.61
+        }
+      }
+    },
+    {
+      "year": 5,
+      "metrics": {
+        "total_population": {
+          "unit": "persons",
+          "baseline_mean": 2380.5,
+          "policy_mean": 2380.5,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "median_modeled_rent": {
+          "unit": "INR/month",
+          "baseline_mean": 15649.15,
+          "policy_mean": 15315.35,
+          "delta_mean": -333.8,
+          "delta_std": 119.58,
+          "delta_p10": -442.59,
+          "delta_p90": -206.53
+        },
+        "mean_commute_min": {
+          "unit": "minutes",
+          "baseline_mean": 12.4,
+          "policy_mean": 12.38,
+          "delta_mean": -0.02,
+          "delta_std": 0.1,
+          "delta_p10": -0.15,
+          "delta_p90": 0.09
+        },
+        "cost_burdened_share_pct": {
+          "unit": "% households",
+          "baseline_mean": 44.55,
+          "policy_mean": 44.4,
+          "delta_mean": -0.15,
+          "delta_std": 0.64,
+          "delta_p10": -0.83,
+          "delta_p90": 0.72
+        },
+        "relocation_rate_pct": {
+          "unit": "% households/year",
+          "baseline_mean": 8.36,
+          "policy_mean": 8.85,
+          "delta_mean": 0.49,
+          "delta_std": 0.79,
+          "delta_p10": -0.11,
+          "delta_p90": 1.34
+        },
+        "displacement_risk_pct": {
+          "unit": "% households",
+          "baseline_mean": 7.15,
+          "policy_mean": 7.25,
+          "delta_mean": 0.1,
+          "delta_std": 0.72,
+          "delta_p10": -0.75,
+          "delta_p90": 0.87
+        }
+      }
+    },
+    {
+      "year": 6,
+      "metrics": {
+        "total_population": {
+          "unit": "persons",
+          "baseline_mean": 2380.5,
+          "policy_mean": 2380.5,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "median_modeled_rent": {
+          "unit": "INR/month",
+          "baseline_mean": 15097.89,
+          "policy_mean": 14732.08,
+          "delta_mean": -365.81,
+          "delta_std": 155.77,
+          "delta_p10": -499.62,
+          "delta_p90": -130.8
+        },
+        "mean_commute_min": {
+          "unit": "minutes",
+          "baseline_mean": 12.36,
+          "policy_mean": 12.36,
+          "delta_mean": 0.01,
+          "delta_std": 0.09,
+          "delta_p10": -0.1,
+          "delta_p90": 0.11
+        },
+        "cost_burdened_share_pct": {
+          "unit": "% households",
+          "baseline_mean": 42.85,
+          "policy_mean": 42.06,
+          "delta_mean": -0.79,
+          "delta_std": 0.29,
+          "delta_p10": -1.12,
+          "delta_p90": -0.48
+        },
+        "relocation_rate_pct": {
+          "unit": "% households/year",
+          "baseline_mean": 8.93,
+          "policy_mean": 8.25,
+          "delta_mean": -0.68,
+          "delta_std": 1.45,
+          "delta_p10": -2.15,
+          "delta_p90": 1.48
+        },
+        "displacement_risk_pct": {
+          "unit": "% households",
+          "baseline_mean": 7.37,
+          "policy_mean": 6.63,
+          "delta_mean": -0.74,
+          "delta_std": 0.66,
+          "delta_p10": -1.52,
+          "delta_p90": 0.01
+        }
+      }
+    },
+    {
+      "year": 7,
+      "metrics": {
+        "total_population": {
+          "unit": "persons",
+          "baseline_mean": 2380.5,
+          "policy_mean": 2380.5,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "median_modeled_rent": {
+          "unit": "INR/month",
+          "baseline_mean": 14672.84,
+          "policy_mean": 14252.91,
+          "delta_mean": -419.94,
+          "delta_std": 215.97,
+          "delta_p10": -618.94,
+          "delta_p90": -289.21
+        },
+        "mean_commute_min": {
+          "unit": "minutes",
+          "baseline_mean": 12.35,
+          "policy_mean": 12.32,
+          "delta_mean": -0.03,
+          "delta_std": 0.1,
+          "delta_p10": -0.12,
+          "delta_p90": 0.1
+        },
+        "cost_burdened_share_pct": {
+          "unit": "% households",
+          "baseline_mean": 40.42,
+          "policy_mean": 39.51,
+          "delta_mean": -0.91,
+          "delta_std": 0.7,
+          "delta_p10": -1.82,
+          "delta_p90": -0.08
+        },
+        "relocation_rate_pct": {
+          "unit": "% households/year",
+          "baseline_mean": 8.31,
+          "policy_mean": 8.43,
+          "delta_mean": 0.12,
+          "delta_std": 0.81,
+          "delta_p10": -1.01,
+          "delta_p90": 1.03
+        },
+        "displacement_risk_pct": {
+          "unit": "% households",
+          "baseline_mean": 6.99,
+          "policy_mean": 6.24,
+          "delta_mean": -0.75,
+          "delta_std": 0.85,
+          "delta_p10": -1.72,
+          "delta_p90": -0.01
+        }
+      }
+    },
+    {
+      "year": 8,
+      "metrics": {
+        "total_population": {
+          "unit": "persons",
+          "baseline_mean": 2380.5,
+          "policy_mean": 2380.5,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "median_modeled_rent": {
+          "unit": "INR/month",
+          "baseline_mean": 14242.83,
+          "policy_mean": 13883.75,
+          "delta_mean": -359.08,
+          "delta_std": 243.01,
+          "delta_p10": -570.11,
+          "delta_p90": 47.59
+        },
+        "mean_commute_min": {
+          "unit": "minutes",
+          "baseline_mean": 12.28,
+          "policy_mean": 12.33,
+          "delta_mean": 0.05,
+          "delta_std": 0.09,
+          "delta_p10": -0.01,
+          "delta_p90": 0.11
+        },
+        "cost_burdened_share_pct": {
+          "unit": "% households",
+          "baseline_mean": 38.62,
+          "policy_mean": 37.25,
+          "delta_mean": -1.37,
+          "delta_std": 0.81,
+          "delta_p10": -2.43,
+          "delta_p90": -0.77
+        },
+        "relocation_rate_pct": {
+          "unit": "% households/year",
+          "baseline_mean": 8.62,
+          "policy_mean": 8.92,
+          "delta_mean": 0.3,
+          "delta_std": 1.39,
+          "delta_p10": -1.12,
+          "delta_p90": 1.29
+        },
+        "displacement_risk_pct": {
+          "unit": "% households",
+          "baseline_mean": 5.95,
+          "policy_mean": 5.71,
+          "delta_mean": -0.24,
+          "delta_std": 0.97,
+          "delta_p10": -1.26,
+          "delta_p90": 1.07
+        }
+      }
+    },
+    {
+      "year": 9,
+      "metrics": {
+        "total_population": {
+          "unit": "persons",
+          "baseline_mean": 2380.5,
+          "policy_mean": 2380.5,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "median_modeled_rent": {
+          "unit": "INR/month",
+          "baseline_mean": 13846.45,
+          "policy_mean": 13480.81,
+          "delta_mean": -365.64,
+          "delta_std": 249.73,
+          "delta_p10": -705.97,
+          "delta_p90": -153.45
+        },
+        "mean_commute_min": {
+          "unit": "minutes",
+          "baseline_mean": 12.27,
+          "policy_mean": 12.3,
+          "delta_mean": 0.03,
+          "delta_std": 0.1,
+          "delta_p10": -0.1,
+          "delta_p90": 0.13
+        },
+        "cost_burdened_share_pct": {
+          "unit": "% households",
+          "baseline_mean": 36.59,
+          "policy_mean": 34.84,
+          "delta_mean": -1.75,
+          "delta_std": 0.93,
+          "delta_p10": -2.82,
+          "delta_p90": -1.02
+        },
+        "relocation_rate_pct": {
+          "unit": "% households/year",
+          "baseline_mean": 8.25,
+          "policy_mean": 8.48,
+          "delta_mean": 0.23,
+          "delta_std": 1.23,
+          "delta_p10": -1.32,
+          "delta_p90": 1.61
+        },
+        "displacement_risk_pct": {
+          "unit": "% households",
+          "baseline_mean": 5.6,
+          "policy_mean": 5.3,
+          "delta_mean": -0.3,
+          "delta_std": 0.68,
+          "delta_p10": -1.0,
+          "delta_p90": 0.31
+        }
+      }
+    },
+    {
+      "year": 10,
+      "metrics": {
+        "total_population": {
+          "unit": "persons",
+          "baseline_mean": 2380.5,
+          "policy_mean": 2380.5,
+          "delta_mean": 0.0,
+          "delta_std": 0.0,
+          "delta_p10": 0.0,
+          "delta_p90": 0.0
+        },
+        "median_modeled_rent": {
+          "unit": "INR/month",
+          "baseline_mean": 13445.53,
+          "policy_mean": 13113.03,
+          "delta_mean": -332.51,
+          "delta_std": 230.61,
+          "delta_p10": -623.35,
+          "delta_p90": -177.61
+        },
+        "mean_commute_min": {
+          "unit": "minutes",
+          "baseline_mean": 12.24,
+          "policy_mean": 12.26,
+          "delta_mean": 0.02,
+          "delta_std": 0.16,
+          "delta_p10": -0.16,
+          "delta_p90": 0.19
+        },
+        "cost_burdened_share_pct": {
+          "unit": "% households",
+          "baseline_mean": 34.44,
+          "policy_mean": 32.48,
+          "delta_mean": -1.96,
+          "delta_std": 0.7,
+          "delta_p10": -2.82,
+          "delta_p90": -1.23
+        },
+        "relocation_rate_pct": {
+          "unit": "% households/year",
+          "baseline_mean": 8.86,
+          "policy_mean": 8.39,
+          "delta_mean": -0.47,
+          "delta_std": 1.33,
+          "delta_p10": -2.56,
+          "delta_p90": 0.52
+        },
+        "displacement_risk_pct": {
+          "unit": "% households",
+          "baseline_mean": 5.1,
+          "policy_mean": 4.77,
+          "delta_mean": -0.33,
+          "delta_std": 0.72,
+          "delta_p10": -1.14,
+          "delta_p90": 0.46
+        }
+      }
+    }
+  ],
+  "disclaimer": "Illustrative scenario simulation. Values represent stylized agent-based interactions and should not be interpreted as empirical real-world property or displacement forecasts."
+}

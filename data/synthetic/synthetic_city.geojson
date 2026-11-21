@@ -1,0 +1,1671 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "dataset_id": "synthetic-6x6-v1",
+    "label": "Synthetic 6x6 Urban Test Grid",
+    "crs": "EPSG:4326",
+    "model_version": "v0.1.0",
+    "seed": 42,
+    "rows": 6,
+    "cols": 6,
+    "zone_count": 36
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Z01",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.179,
+              28.5839
+            ],
+            [
+              77.18900000000001,
+              28.5839
+            ],
+            [
+              77.18900000000001,
+              28.5939
+            ],
+            [
+              77.179,
+              28.5939
+            ],
+            [
+              77.179,
+              28.5839
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z01",
+        "name": "Zone Z01 (0,0)",
+        "row": 0,
+        "col": 0,
+        "land_use": "residential",
+        "housing_units_total": 175,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 17,
+        "baseline_monthly_rent": 15446,
+        "access_score": 0.264,
+        "center_lon": 77.184,
+        "center_lat": 28.5889,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z02",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.18900000000001,
+              28.5839
+            ],
+            [
+              77.19900000000001,
+              28.5839
+            ],
+            [
+              77.19900000000001,
+              28.5939
+            ],
+            [
+              77.18900000000001,
+              28.5939
+            ],
+            [
+              77.18900000000001,
+              28.5839
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z02",
+        "name": "Zone Z02 (0,1)",
+        "row": 0,
+        "col": 1,
+        "land_use": "industrial",
+        "housing_units_total": 0,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 289,
+        "baseline_monthly_rent": 10174,
+        "access_score": 0.405,
+        "center_lon": 77.194,
+        "center_lat": 28.5889,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z03",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.199,
+              28.5839
+            ],
+            [
+              77.209,
+              28.5839
+            ],
+            [
+              77.209,
+              28.5939
+            ],
+            [
+              77.199,
+              28.5939
+            ],
+            [
+              77.199,
+              28.5839
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z03",
+        "name": "Zone Z03 (0,2)",
+        "row": 0,
+        "col": 2,
+        "land_use": "residential",
+        "housing_units_total": 167,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 17,
+        "baseline_monthly_rent": 18521,
+        "access_score": 0.451,
+        "center_lon": 77.204,
+        "center_lat": 28.5889,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z04",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.209,
+              28.5839
+            ],
+            [
+              77.21900000000001,
+              28.5839
+            ],
+            [
+              77.21900000000001,
+              28.5939
+            ],
+            [
+              77.209,
+              28.5939
+            ],
+            [
+              77.209,
+              28.5839
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z04",
+        "name": "Zone Z04 (0,3)",
+        "row": 0,
+        "col": 3,
+        "land_use": "residential",
+        "housing_units_total": 223,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 32,
+        "baseline_monthly_rent": 18600,
+        "access_score": 0.412,
+        "center_lon": 77.214,
+        "center_lat": 28.5889,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z05",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21900000000001,
+              28.5839
+            ],
+            [
+              77.22900000000001,
+              28.5839
+            ],
+            [
+              77.22900000000001,
+              28.5939
+            ],
+            [
+              77.21900000000001,
+              28.5939
+            ],
+            [
+              77.21900000000001,
+              28.5839
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z05",
+        "name": "Zone Z05 (0,4)",
+        "row": 0,
+        "col": 4,
+        "land_use": "residential",
+        "housing_units_total": 243,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 37,
+        "baseline_monthly_rent": 16591,
+        "access_score": 0.354,
+        "center_lon": 77.224,
+        "center_lat": 28.5889,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z06",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.229,
+              28.5839
+            ],
+            [
+              77.239,
+              28.5839
+            ],
+            [
+              77.239,
+              28.5939
+            ],
+            [
+              77.229,
+              28.5939
+            ],
+            [
+              77.229,
+              28.5839
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z06",
+        "name": "Zone Z06 (0,5)",
+        "row": 0,
+        "col": 5,
+        "land_use": "industrial",
+        "housing_units_total": 0,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 237,
+        "baseline_monthly_rent": 10556,
+        "access_score": 0.281,
+        "center_lon": 77.234,
+        "center_lat": 28.5889,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z07",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.179,
+              28.5939
+            ],
+            [
+              77.18900000000001,
+              28.5939
+            ],
+            [
+              77.18900000000001,
+              28.603900000000003
+            ],
+            [
+              77.179,
+              28.603900000000003
+            ],
+            [
+              77.179,
+              28.5939
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z07",
+        "name": "Zone Z07 (1,0)",
+        "row": 1,
+        "col": 0,
+        "land_use": "industrial",
+        "housing_units_total": 0,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 176,
+        "baseline_monthly_rent": 10185,
+        "access_score": 0.353,
+        "center_lon": 77.184,
+        "center_lat": 28.5989,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z08",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.18900000000001,
+              28.5939
+            ],
+            [
+              77.19900000000001,
+              28.5939
+            ],
+            [
+              77.19900000000001,
+              28.603900000000003
+            ],
+            [
+              77.18900000000001,
+              28.603900000000003
+            ],
+            [
+              77.18900000000001,
+              28.5939
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z08",
+        "name": "Zone Z08 (1,1)",
+        "row": 1,
+        "col": 1,
+        "land_use": "mixed_use",
+        "housing_units_total": 103,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 95,
+        "baseline_monthly_rent": 22859,
+        "access_score": 0.51,
+        "center_lon": 77.194,
+        "center_lat": 28.5989,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z09",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.199,
+              28.5939
+            ],
+            [
+              77.209,
+              28.5939
+            ],
+            [
+              77.209,
+              28.603900000000003
+            ],
+            [
+              77.199,
+              28.603900000000003
+            ],
+            [
+              77.199,
+              28.5939
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z09",
+        "name": "Zone Z09 (1,2)",
+        "row": 1,
+        "col": 2,
+        "land_use": "commercial",
+        "housing_units_total": 0,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 316,
+        "baseline_monthly_rent": 28633,
+        "access_score": 0.668,
+        "center_lon": 77.204,
+        "center_lat": 28.5989,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z10",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.209,
+              28.5939
+            ],
+            [
+              77.21900000000001,
+              28.5939
+            ],
+            [
+              77.21900000000001,
+              28.603900000000003
+            ],
+            [
+              77.209,
+              28.603900000000003
+            ],
+            [
+              77.209,
+              28.5939
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z10",
+        "name": "Zone Z10 (1,3)",
+        "row": 1,
+        "col": 3,
+        "land_use": "residential",
+        "housing_units_total": 220,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 29,
+        "baseline_monthly_rent": 21746,
+        "access_score": 0.622,
+        "center_lon": 77.214,
+        "center_lat": 28.5989,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z11",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21900000000001,
+              28.5939
+            ],
+            [
+              77.22900000000001,
+              28.5939
+            ],
+            [
+              77.22900000000001,
+              28.603900000000003
+            ],
+            [
+              77.21900000000001,
+              28.603900000000003
+            ],
+            [
+              77.21900000000001,
+              28.5939
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z11",
+        "name": "Zone Z11 (1,4)",
+        "row": 1,
+        "col": 4,
+        "land_use": "residential",
+        "housing_units_total": 148,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 11,
+        "baseline_monthly_rent": 19923,
+        "access_score": 0.536,
+        "center_lon": 77.224,
+        "center_lat": 28.5989,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z12",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.229,
+              28.5939
+            ],
+            [
+              77.239,
+              28.5939
+            ],
+            [
+              77.239,
+              28.603900000000003
+            ],
+            [
+              77.229,
+              28.603900000000003
+            ],
+            [
+              77.229,
+              28.5939
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z12",
+        "name": "Zone Z12 (1,5)",
+        "row": 1,
+        "col": 5,
+        "land_use": "park",
+        "housing_units_total": 0,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 12,
+        "baseline_monthly_rent": 0,
+        "access_score": 0.409,
+        "center_lon": 77.234,
+        "center_lat": 28.5989,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z13",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.179,
+              28.6039
+            ],
+            [
+              77.18900000000001,
+              28.6039
+            ],
+            [
+              77.18900000000001,
+              28.6139
+            ],
+            [
+              77.179,
+              28.6139
+            ],
+            [
+              77.179,
+              28.6039
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z13",
+        "name": "Zone Z13 (2,0)",
+        "row": 2,
+        "col": 0,
+        "land_use": "residential",
+        "housing_units_total": 198,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 30,
+        "baseline_monthly_rent": 19178,
+        "access_score": 0.496,
+        "center_lon": 77.184,
+        "center_lat": 28.6089,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z14",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.18900000000001,
+              28.6039
+            ],
+            [
+              77.19900000000001,
+              28.6039
+            ],
+            [
+              77.19900000000001,
+              28.6139
+            ],
+            [
+              77.18900000000001,
+              28.6139
+            ],
+            [
+              77.18900000000001,
+              28.6039
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z14",
+        "name": "Zone Z14 (2,1)",
+        "row": 2,
+        "col": 1,
+        "land_use": "residential",
+        "housing_units_total": 225,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 18,
+        "baseline_monthly_rent": 21379,
+        "access_score": 0.631,
+        "center_lon": 77.194,
+        "center_lat": 28.6089,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z15",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.199,
+              28.6039
+            ],
+            [
+              77.209,
+              28.6039
+            ],
+            [
+              77.209,
+              28.6139
+            ],
+            [
+              77.199,
+              28.6139
+            ],
+            [
+              77.199,
+              28.6039
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z15",
+        "name": "Zone Z15 (2,2)",
+        "row": 2,
+        "col": 2,
+        "land_use": "commercial",
+        "housing_units_total": 0,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 382,
+        "baseline_monthly_rent": 31600,
+        "access_score": 0.868,
+        "center_lon": 77.204,
+        "center_lat": 28.6089,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z16",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.209,
+              28.6039
+            ],
+            [
+              77.21900000000001,
+              28.6039
+            ],
+            [
+              77.21900000000001,
+              28.6139
+            ],
+            [
+              77.209,
+              28.6139
+            ],
+            [
+              77.209,
+              28.6039
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z16",
+        "name": "Zone Z16 (2,3)",
+        "row": 2,
+        "col": 3,
+        "land_use": "mixed_use",
+        "housing_units_total": 90,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 149,
+        "baseline_monthly_rent": 26559,
+        "access_score": 0.817,
+        "center_lon": 77.214,
+        "center_lat": 28.6089,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z17",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21900000000001,
+              28.6039
+            ],
+            [
+              77.22900000000001,
+              28.6039
+            ],
+            [
+              77.22900000000001,
+              28.6139
+            ],
+            [
+              77.21900000000001,
+              28.6139
+            ],
+            [
+              77.21900000000001,
+              28.6039
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z17",
+        "name": "Zone Z17 (2,4)",
+        "row": 2,
+        "col": 4,
+        "land_use": "mixed_use",
+        "housing_units_total": 98,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 177,
+        "baseline_monthly_rent": 23729,
+        "access_score": 0.714,
+        "center_lon": 77.224,
+        "center_lat": 28.6089,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z18",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.229,
+              28.6039
+            ],
+            [
+              77.239,
+              28.6039
+            ],
+            [
+              77.239,
+              28.6139
+            ],
+            [
+              77.229,
+              28.6139
+            ],
+            [
+              77.229,
+              28.6039
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z18",
+        "name": "Zone Z18 (2,5)",
+        "row": 2,
+        "col": 5,
+        "land_use": "residential",
+        "housing_units_total": 245,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 11,
+        "baseline_monthly_rent": 19120,
+        "access_score": 0.486,
+        "center_lon": 77.234,
+        "center_lat": 28.6089,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z19",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.179,
+              28.6139
+            ],
+            [
+              77.18900000000001,
+              28.6139
+            ],
+            [
+              77.18900000000001,
+              28.623900000000003
+            ],
+            [
+              77.179,
+              28.623900000000003
+            ],
+            [
+              77.179,
+              28.6139
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z19",
+        "name": "Zone Z19 (3,0)",
+        "row": 3,
+        "col": 0,
+        "land_use": "residential",
+        "housing_units_total": 256,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 40,
+        "baseline_monthly_rent": 18644,
+        "access_score": 0.449,
+        "center_lon": 77.184,
+        "center_lat": 28.6189,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z20",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.18900000000001,
+              28.6139
+            ],
+            [
+              77.19900000000001,
+              28.6139
+            ],
+            [
+              77.19900000000001,
+              28.623900000000003
+            ],
+            [
+              77.18900000000001,
+              28.623900000000003
+            ],
+            [
+              77.18900000000001,
+              28.6139
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z20",
+        "name": "Zone Z20 (3,1)",
+        "row": 3,
+        "col": 1,
+        "land_use": "residential",
+        "housing_units_total": 203,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 22,
+        "baseline_monthly_rent": 21744,
+        "access_score": 0.686,
+        "center_lon": 77.194,
+        "center_lat": 28.6189,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z21",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.199,
+              28.6139
+            ],
+            [
+              77.209,
+              28.6139
+            ],
+            [
+              77.209,
+              28.623900000000003
+            ],
+            [
+              77.199,
+              28.623900000000003
+            ],
+            [
+              77.199,
+              28.6139
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z21",
+        "name": "Zone Z21 (3,2)",
+        "row": 3,
+        "col": 2,
+        "land_use": "commercial",
+        "housing_units_total": 0,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 255,
+        "baseline_monthly_rent": 31600,
+        "access_score": 0.864,
+        "center_lon": 77.204,
+        "center_lat": 28.6189,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z22",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.209,
+              28.6139
+            ],
+            [
+              77.21900000000001,
+              28.6139
+            ],
+            [
+              77.21900000000001,
+              28.623900000000003
+            ],
+            [
+              77.209,
+              28.623900000000003
+            ],
+            [
+              77.209,
+              28.6139
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z22",
+        "name": "Zone Z22 (3,3)",
+        "row": 3,
+        "col": 3,
+        "land_use": "mixed_use",
+        "housing_units_total": 103,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 164,
+        "baseline_monthly_rent": 26657,
+        "access_score": 0.825,
+        "center_lon": 77.214,
+        "center_lat": 28.6189,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z23",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21900000000001,
+              28.6139
+            ],
+            [
+              77.22900000000001,
+              28.6139
+            ],
+            [
+              77.22900000000001,
+              28.623900000000003
+            ],
+            [
+              77.21900000000001,
+              28.623900000000003
+            ],
+            [
+              77.21900000000001,
+              28.6139
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z23",
+        "name": "Zone Z23 (3,4)",
+        "row": 3,
+        "col": 4,
+        "land_use": "residential",
+        "housing_units_total": 157,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 26,
+        "baseline_monthly_rent": 20962,
+        "access_score": 0.673,
+        "center_lon": 77.224,
+        "center_lat": 28.6189,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z24",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.229,
+              28.6139
+            ],
+            [
+              77.239,
+              28.6139
+            ],
+            [
+              77.239,
+              28.623900000000003
+            ],
+            [
+              77.229,
+              28.623900000000003
+            ],
+            [
+              77.229,
+              28.6139
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z24",
+        "name": "Zone Z24 (3,5)",
+        "row": 3,
+        "col": 5,
+        "land_use": "park",
+        "housing_units_total": 0,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 9,
+        "baseline_monthly_rent": 0,
+        "access_score": 0.485,
+        "center_lon": 77.234,
+        "center_lat": 28.6189,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z25",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.179,
+              28.6239
+            ],
+            [
+              77.18900000000001,
+              28.6239
+            ],
+            [
+              77.18900000000001,
+              28.6339
+            ],
+            [
+              77.179,
+              28.6339
+            ],
+            [
+              77.179,
+              28.6239
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z25",
+        "name": "Zone Z25 (4,0)",
+        "row": 4,
+        "col": 0,
+        "land_use": "industrial",
+        "housing_units_total": 0,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 258,
+        "baseline_monthly_rent": 11193,
+        "access_score": 0.394,
+        "center_lon": 77.184,
+        "center_lat": 28.6289,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z26",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.18900000000001,
+              28.6239
+            ],
+            [
+              77.19900000000001,
+              28.6239
+            ],
+            [
+              77.19900000000001,
+              28.6339
+            ],
+            [
+              77.18900000000001,
+              28.6339
+            ],
+            [
+              77.18900000000001,
+              28.6239
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z26",
+        "name": "Zone Z26 (4,1)",
+        "row": 4,
+        "col": 1,
+        "land_use": "residential",
+        "housing_units_total": 199,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 26,
+        "baseline_monthly_rent": 19103,
+        "access_score": 0.538,
+        "center_lon": 77.194,
+        "center_lat": 28.6289,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z27",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.199,
+              28.6239
+            ],
+            [
+              77.209,
+              28.6239
+            ],
+            [
+              77.209,
+              28.6339
+            ],
+            [
+              77.199,
+              28.6339
+            ],
+            [
+              77.199,
+              28.6239
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z27",
+        "name": "Zone Z27 (4,2)",
+        "row": 4,
+        "col": 2,
+        "land_use": "commercial",
+        "housing_units_total": 0,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 394,
+        "baseline_monthly_rent": 28633,
+        "access_score": 0.67,
+        "center_lon": 77.204,
+        "center_lat": 28.6289,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z28",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.209,
+              28.6239
+            ],
+            [
+              77.21900000000001,
+              28.6239
+            ],
+            [
+              77.21900000000001,
+              28.6339
+            ],
+            [
+              77.209,
+              28.6339
+            ],
+            [
+              77.209,
+              28.6239
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z28",
+        "name": "Zone Z28 (4,3)",
+        "row": 4,
+        "col": 3,
+        "land_use": "mixed_use",
+        "housing_units_total": 138,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 124,
+        "baseline_monthly_rent": 24618,
+        "access_score": 0.687,
+        "center_lon": 77.214,
+        "center_lat": 28.6289,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z29",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21900000000001,
+              28.6239
+            ],
+            [
+              77.22900000000001,
+              28.6239
+            ],
+            [
+              77.22900000000001,
+              28.6339
+            ],
+            [
+              77.21900000000001,
+              28.6339
+            ],
+            [
+              77.21900000000001,
+              28.6239
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z29",
+        "name": "Zone Z29 (4,4)",
+        "row": 4,
+        "col": 4,
+        "land_use": "residential",
+        "housing_units_total": 160,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 24,
+        "baseline_monthly_rent": 18606,
+        "access_score": 0.534,
+        "center_lon": 77.224,
+        "center_lat": 28.6289,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z30",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.229,
+              28.6239
+            ],
+            [
+              77.239,
+              28.6239
+            ],
+            [
+              77.239,
+              28.6339
+            ],
+            [
+              77.229,
+              28.6339
+            ],
+            [
+              77.229,
+              28.6239
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z30",
+        "name": "Zone Z30 (4,5)",
+        "row": 4,
+        "col": 5,
+        "land_use": "industrial",
+        "housing_units_total": 0,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 278,
+        "baseline_monthly_rent": 11524,
+        "access_score": 0.404,
+        "center_lon": 77.234,
+        "center_lat": 28.6289,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z31",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.179,
+              28.6339
+            ],
+            [
+              77.18900000000001,
+              28.6339
+            ],
+            [
+              77.18900000000001,
+              28.643900000000002
+            ],
+            [
+              77.179,
+              28.643900000000002
+            ],
+            [
+              77.179,
+              28.6339
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z31",
+        "name": "Zone Z31 (5,0)",
+        "row": 5,
+        "col": 0,
+        "land_use": "residential",
+        "housing_units_total": 220,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 19,
+        "baseline_monthly_rent": 16683,
+        "access_score": 0.251,
+        "center_lon": 77.184,
+        "center_lat": 28.6389,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z32",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.18900000000001,
+              28.6339
+            ],
+            [
+              77.19900000000001,
+              28.6339
+            ],
+            [
+              77.19900000000001,
+              28.643900000000002
+            ],
+            [
+              77.18900000000001,
+              28.643900000000002
+            ],
+            [
+              77.18900000000001,
+              28.6339
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z32",
+        "name": "Zone Z32 (5,1)",
+        "row": 5,
+        "col": 1,
+        "land_use": "residential",
+        "housing_units_total": 187,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 34,
+        "baseline_monthly_rent": 16902,
+        "access_score": 0.382,
+        "center_lon": 77.194,
+        "center_lat": 28.6389,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z33",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.199,
+              28.6339
+            ],
+            [
+              77.209,
+              28.6339
+            ],
+            [
+              77.209,
+              28.643900000000002
+            ],
+            [
+              77.199,
+              28.643900000000002
+            ],
+            [
+              77.199,
+              28.6339
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z33",
+        "name": "Zone Z33 (5,2)",
+        "row": 5,
+        "col": 2,
+        "land_use": "park",
+        "housing_units_total": 0,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 5,
+        "baseline_monthly_rent": 0,
+        "access_score": 0.505,
+        "center_lon": 77.204,
+        "center_lat": 28.6389,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z34",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.209,
+              28.6339
+            ],
+            [
+              77.21900000000001,
+              28.6339
+            ],
+            [
+              77.21900000000001,
+              28.643900000000002
+            ],
+            [
+              77.209,
+              28.643900000000002
+            ],
+            [
+              77.209,
+              28.6339
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z34",
+        "name": "Zone Z34 (5,3)",
+        "row": 5,
+        "col": 3,
+        "land_use": "residential",
+        "housing_units_total": 154,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 39,
+        "baseline_monthly_rent": 18236,
+        "access_score": 0.469,
+        "center_lon": 77.214,
+        "center_lat": 28.6389,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z35",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.21900000000001,
+              28.6339
+            ],
+            [
+              77.22900000000001,
+              28.6339
+            ],
+            [
+              77.22900000000001,
+              28.643900000000002
+            ],
+            [
+              77.21900000000001,
+              28.643900000000002
+            ],
+            [
+              77.21900000000001,
+              28.6339
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z35",
+        "name": "Zone Z35 (5,4)",
+        "row": 5,
+        "col": 4,
+        "land_use": "industrial",
+        "housing_units_total": 0,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 211,
+        "baseline_monthly_rent": 10116,
+        "access_score": 0.43,
+        "center_lon": 77.224,
+        "center_lat": 28.6389,
+        "data_quality": "synthetic_verified"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Z36",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.229,
+              28.6339
+            ],
+            [
+              77.239,
+              28.6339
+            ],
+            [
+              77.239,
+              28.643900000000002
+            ],
+            [
+              77.229,
+              28.643900000000002
+            ],
+            [
+              77.229,
+              28.6339
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "Z36",
+        "name": "Zone Z36 (5,5)",
+        "row": 5,
+        "col": 5,
+        "land_use": "park",
+        "housing_units_total": 0,
+        "housing_units_occupied": 0,
+        "jobs_capacity": 7,
+        "baseline_monthly_rent": 0,
+        "access_score": 0.288,
+        "center_lon": 77.234,
+        "center_lat": 28.6389,
+        "data_quality": "synthetic_verified"
+      }
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+import React, { useEffect, useState } from "react";
+import {
+  FeatureCollection,
+  PolicyChange,
+  RunResults,
+  ZoneProperties,
+} from "./types";
+import {
+  fetchDatasetZones,
+  createScenario,
+  addPolicyChange,
+  startSimulationRun,
+  pollRunStatus,
+  fetchRunResults,
+} from "./api";
+import { CityMap } from "./components/CityMap";
+import { PolicyPanel } from "./components/PolicyPanel";
+import { KpiCards } from "./components/KpiCards";
+import { TimelineSlider } from "./components/TimelineSlider";
+import { ComparisonCharts } from "./components/ComparisonCharts";
+import { ZoneInspector } from "./components/ZoneInspector";
+import { AssumptionsModal } from "./components/AssumptionsModal";
+import {
+  Building,
+  ShieldAlert,
+  Info,
+  Layers,
+  Sparkles,
+  Download,
+} from "lucide-react";
+
+export const App: React.FC = () => {
+  const [zones, setZones] = useState<FeatureCollection | null>(null);
+  const [selectedZone, setSelectedZone] = useState<ZoneProperties | null>(null);
+  const [affectedZoneIds, setAffectedZoneIds] = useState<string[]>([
+    "Z13",
+    "Z14",
+    "Z19",
+    "Z20",
+  ]);
+  const [activeYear, setActiveYear] = useState<number>(0);
+  const [colorMetric, setColorMetric] = useState<
+    "land_use" | "rent" | "population" | "vacancy"
+  >("land_use");
+
+  const [policy, setPolicy] = useState<PolicyChange>({
+    policy_type: "rezone",
+    effective_year: 2,
+    construction_lag_years: 1,
+    attributes: {
+      new_land_use: "residential",
+      additional_housing_units: 150,
+    },
+    affected_zone_ids: ["Z13", "Z14", "Z19", "Z20"],
+  });
+
+  const [agentCount, setAgentCount] = useState<number>(1000);
+  const [seed, setSeed] = useState<number>(42);
+  const [isRunning, setIsRunning] = useState<boolean>(false);
+  const [progressPct, setProgressPct] = useState<number>(0);
+  const [runResults, setRunResults] = useState<RunResults | null>(null);
+  const [isAssumptionsOpen, setIsAssumptionsOpen] = useState<boolean>(false);
+
+  // Initial data load and initial run
+  useEffect(() => {
+    async function init() {
+      const fc = await fetchDatasetZones();
+      setZones(fc);
+      if (fc.features.length > 0) {
+        setSelectedZone(fc.features[0].properties);
+      }
+      // Run initial paired counterfactual automatically so user sees results immediately
+      executeSimulation(fc, [
+        {
+          policy_type: "rezone",
+          effective_year: 2,
+          construction_lag_years: 1,
+          attributes: {
+            new_land_use: "residential",
+            additional_housing_units: 150,
+          },
+          affected_zone_ids: ["Z13", "Z14", "Z19", "Z20"],
+        },
+      ]);
+    }
+    init();
+  }, []);
+
+  const handleToggleZoneInPolicy = (zoneId: string) => {
+    setAffectedZoneIds((prev) =>
+      prev.includes(zoneId) ? prev.filter((id) => id !== zoneId) : [...prev, zoneId]
+    );
+  };
+
+  const handleSelectPresetZones = (preset: string) => {
+    if (preset === "fringe_mixed") {
+      setAffectedZoneIds(["Z13", "Z14", "Z19", "Z20"]);
+    } else if (preset === "east_corridor") {
+      setAffectedZoneIds(["Z06", "Z12", "Z18", "Z24", "Z30", "Z36"]);
+    }
+  };
+
+  const executeSimulation = async (
+    customZones?: FeatureCollection,
+    customPolicies?: PolicyChange[]
+  ) => {
+    setIsRunning(true);
+    setProgressPct(10);
+
+    const activePolicies = customPolicies || [
+      {
+        ...policy,
+        affected_zone_ids: affectedZoneIds,
+      },
+    ];
+
+    try {
+      // 1. Create scenario
+      const sc = await createScenario("User Interactive Scenario");
+      setProgressPct(30);
+
+      // 2. Add policy
+      if (activePolicies.length > 0) {
+        await addPolicyChange(sc.scenario_id, activePolicies[0]);
+      }
+      setProgressPct(50);
+
+      // 3. Start paired run
+      const runJob = await startSimulationRun(sc.scenario_id, [seed], agentCount);
+      setProgressPct(70);
+
+      // 4. Poll until ready
+      if (!runJob.job_id.startsWith("offline-")) {
+        for (let i = 0; i < 20; i++) {
+          const poll = await pollRunStatus(runJob.job_id);
+          setProgressPct(Math.max(70, poll.progress_pct));
+          if (poll.status === "completed" || poll.status === "failed") break;
+          await new Promise((r) => setTimeout(r, 600));
+        }
+      }
+
+      // 5. Fetch results
+      const results = await fetchRunResults(
+        runJob.job_id,
+        customZones || zones || undefined,
+        activePolicies
+      );
+      setRunResults(results);
+      setProgressPct(100);
+    } catch (e) {
+      console.error("Simulation run error:", e);
+    } finally {
+      setIsRunning(false);
+    }
+  };
+
+  // Extract current year data
+  const currentYearResult = runResults ? runResults.years[activeYear] : null;
+  const currentZoneMap =
+    runResults?.zone_metrics?.policy?.[activeYear.toString()] ||
+    runResults?.zone_metrics?.policy?.[activeYear] ||
+    null;
+
+  // Map zone list to dictionary
+  const zoneYearDict = currentZoneMap
+    ? Object.fromEntries(currentZoneMap.map((z) => [z.zone_id, z]))
+    : null;
+
+  return (
+    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-indigo-500 selection:text-white">
+      {/* Top Navigation Bar */}
+      <header className="sticky top-0 z-40 border-b border-slate-800 bg-slate-950/80 backdrop-blur-md px-6 py-3.5">
+        <div className="mx-auto flex max-w-7xl items-center justify-between">
+          <div className="flex items-center gap-3">
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-tr from-indigo-600 to-purple-600 shadow-md shadow-indigo-500/20">
+              <Building className="h-5 w-5 text-white" />
+            </div>
+            <div>
+              <div className="flex items-center gap-2">
+                <h1 className="text-base font-bold tracking-tight text-white">
+                  SimCity AI
+                </h1>
+                <span className="rounded-full bg-indigo-500/10 px-2 py-0.5 text-[10px] font-bold text-indigo-400 border border-indigo-500/20">
+                  v0.1 Synthetic MVP
+                </span>
+              </div>
+              <p className="text-[11px] text-slate-400">
+                Agent-Based Urban Zoning & Housing Policy Simulator
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-3">
+            <button
+              onClick={() => setIsAssumptionsOpen(true)}
+              className="flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-300 hover:bg-slate-800 hover:text-white transition shadow-sm"
+            >
+              <Info className="h-3.5 w-3.5 text-indigo-400" />
+              <span>Assumptions & Data Provenance</span>
+            </button>
+
+            <button
+              onClick={() => setIsAssumptionsOpen(true)}
+              disabled={!runResults}
+              className="flex items-center gap-1.5 rounded-xl bg-indigo-600 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-indigo-500 transition shadow-sm disabled:opacity-40"
+            >
+              <Download className="h-3.5 w-3.5" />
+              <span>Export CSV</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      {/* Model Disclaimer Bar */}
+      <div className="border-b border-indigo-900/30 bg-indigo-950/30 px-6 py-2 text-center text-xs text-indigo-200">
+        <span className="font-semibold text-indigo-300">Notice:</span> Synthetic 10-year exploratory simulation. Illustrative agent interactions; not an empirical real-world property price or displacement forecast.
+      </div>
+
+      {/* Main Content Layout */}
+      <main className="mx-auto flex-1 w-full max-w-7xl p-5 md:p-6">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          {/* Left Column: Policy Controls & Zone Inspector (4 cols) */}
+          <div className="lg:col-span-5 flex flex-col gap-6">
+            <PolicyPanel
+              policy={policy}
+              onPolicyChange={setPolicy}
+              affectedZoneIds={affectedZoneIds}
+              onSelectPresetZones={handleSelectPresetZones}
+              onClearAffectedZones={() => setAffectedZoneIds([])}
+              onRunSimulation={() => executeSimulation()}
+              isRunning={isRunning}
+              progressPct={progressPct}
+              agentCount={agentCount}
+              onAgentCountChange={setAgentCount}
+              seed={seed}
+              onSeedChange={setSeed}
+            />
+
+            <ZoneInspector zone={selectedZone} activeYear={activeYear} />
+          </div>
+
+          {/* Right Column: KPI Cards, City Map Grid, Slider, Charts (7 cols) */}
+          <div className="lg:col-span-7 flex flex-col gap-6">
+            {/* KPI Summary Cards */}
+            <KpiCards
+              currentYearResult={currentYearResult}
+              activeYear={activeYear}
+            />
+
+            {/* Spatial Grid Map */}
+            <CityMap
+              zones={zones}
+              selectedZone={selectedZone}
+              onSelectZone={(z) => setSelectedZone(z)}
+              affectedZoneIds={affectedZoneIds}
+              onToggleZoneInPolicy={handleToggleZoneInPolicy}
+              activeYear={activeYear}
+              policyActive={
+                activeYear >= policy.effective_year + policy.construction_lag_years
+              }
+              zoneYearMetrics={zoneYearDict}
+              colorMetric={colorMetric}
+              onColorMetricChange={setColorMetric}
+            />
+
+            {/* 10-Year Timeline Scrubber */}
+            <TimelineSlider
+              activeYear={activeYear}
+              onYearChange={setActiveYear}
+              maxYear={10}
+            />
+
+            {/* 10-Year Trajectory Comparison Charts */}
+            <ComparisonCharts
+              years={runResults ? runResults.years : []}
+              activeYear={activeYear}
+              onSelectYear={setActiveYear}
+            />
+          </div>
+        </div>
+      </main>
+
+      {/* Assumptions & Export Modal */}
+      <AssumptionsModal
+        isOpen={isAssumptionsOpen}
+        onClose={() => setIsAssumptionsOpen(false)}
+        runResults={runResults}
+      />
+
+      {/* Footer */}
+      <footer className="border-t border-slate-900 bg-slate-950 px-6 py-4 text-center text-xs text-slate-500">
+        SimCity AI · Open Geospatial (GeoPandas + Shapely) · Mesa 3.x Agent-Based Modeling · FastAPI & React
+      </footer>
+    </div>
+  );
+};
+
+export default App;
