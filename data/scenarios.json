@@ -1158,5 +1158,51 @@
       }
     ],
     "created_at": "2026-11-21T19:21:04.002146+00:00"
+  },
+  "415b8fba-7a45-4d37-8a74-2c270a932921": {
+    "scenario_id": "415b8fba-7a45-4d37-8a74-2c270a932921",
+    "name": "User Interactive Scenario",
+    "dataset_id": "real-delhi-cp-v1",
+    "description": "Evaluate rezoning commercial/industrial fringe into high-density residential",
+    "policy_changes": [
+      {
+        "change_id": "9e2e8e8b-bdd9-4027-989a-554da2866641",
+        "scenario_id": "415b8fba-7a45-4d37-8a74-2c270a932921",
+        "policy_type": "rezone",
+        "effective_year": 2,
+        "construction_lag_years": 1,
+        "attributes": {
+          "new_land_use": "residential",
+          "additional_housing_units": 150
+        },
+        "geometry": null,
+        "affected_zones": [],
+        "created_at": "2026-12-04T06:07:12.163126+00:00"
+      }
+    ],
+    "created_at": "2026-12-04T06:07:11.556274+00:00"
+  },
+  "f1642a1e-12e9-47a4-96ef-9dca36b2a3c6": {
+    "scenario_id": "f1642a1e-12e9-47a4-96ef-9dca36b2a3c6",
+    "name": "User Interactive Scenario",
+    "dataset_id": "real-delhi-cp-v1",
+    "description": "Evaluate rezoning commercial/industrial fringe into high-density residential",
+    "policy_changes": [
+      {
+        "change_id": "41fa37b4-4b80-4853-a74a-06b764ff57fd",
+        "scenario_id": "f1642a1e-12e9-47a4-96ef-9dca36b2a3c6",
+        "policy_type": "rezone",
+        "effective_year": 2,
+        "construction_lag_years": 1,
+        "attributes": {
+          "new_land_use": "residential",
+          "additional_housing_units": 150
+        },
+        "geometry": null,
+        "affected_zones": [],
+        "created_at": "2026-12-04T06:07:12.154330+00:00"
+      }
+    ],
+    "created_at": "2026-12-04T06:07:11.586905+00:00"
   }
 }
