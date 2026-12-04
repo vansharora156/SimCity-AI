@@ -20,7 +20,7 @@
 ## Weekly ritual
 **Monday:** pick 3–5 tasks from sprint backlog.  
 **Midweek:** validate one vertical slice with an automated test.  
-**Weekend:** record evidence in `GPD/STATE.md`, log changes and show a reproducible demo.
+**Weekend:** record evidence in progress logs, log changes and show a reproducible demo.
 
 ## Critical MVP path
 Do not let unverified pricing data delay development. Keep synthetic city as reproducibility control even after adding real geography.

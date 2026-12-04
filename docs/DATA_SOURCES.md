@@ -34,7 +34,7 @@
 ## Data dictionary (minimum)
 - `zones`: `zone_id`, `geometry`, `land_use`, `housing_units`, `jobs_capacity`, `accessibility_index`, `baseline_rent_monthly`, `source_quality`.
 - `roads`: `road_id`, `u`, `v`, `geometry`, `length_m`, `nominal_speed_kph`, `travel_cost_min`, `source`.
-- `agents`: synthetic household fields in `GPD/REQUIREMENTS.md`.
+- `agents`: synthetic household fields (`household_size`, `annual_income`, `home_zone_id`, `work_zone_id`, `tenure`, `commute_mode`).
 
 ## Open-data compliance
 Use map/tile attribution; OSM derivatives may have ODbL obligations. Verify whether any **tiles** are allowed for production use under their separate service terms; open map *software* does not mean unlimited free hosted tiles. Do not redistribute government, commercial or OSM datasets without checking their terms. Never store actual private household microdata for the demo.

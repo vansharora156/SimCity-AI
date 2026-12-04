@@ -2,9 +2,6 @@
 
 Verified against publicly available documentation on **2026-11-19**. Product versions and API signatures evolve; use each library's current **stable** documentation when coding, rather than pre-release docs.
 
-## Planning / GPD
-- Get Physics Done README — https://github.com/psi-oss/get-physics-done — GPD is a physics-research workflow, provides project, requirements, roadmap, state and phase files.
-
 ## Core code
 - Mesa stable documentation — https://mesa.readthedocs.io/stable/
 - Mesa releases — https://github.com/mesa/mesa/releases

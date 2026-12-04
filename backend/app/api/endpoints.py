@@ -1,6 +1,6 @@
 """
 FastAPI router for SimCity AI v1 endpoints.
-Matches API_CONTRACT.md and GPD requirements.
+Matches API_CONTRACT.md requirements.
 """
 
 import csv

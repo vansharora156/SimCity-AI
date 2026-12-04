@@ -1,6 +1,6 @@
 """
 Pydantic contracts and API schemas for SimCity AI.
-Implements API_CONTRACT.md and GPD/REQUIREMENTS.md.
+Implements API_CONTRACT.md specifications.
 """
 
 from datetime import datetime, timezone
